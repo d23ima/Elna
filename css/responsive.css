@@ -9,6 +9,11 @@
     .quick-nav-overlay { display: none; }
 }
 
+@media (max-width: 1024px) {
+    .preview-grid--4,
+    .hollow-compare__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 767.98px) {
     .hero-actions,
     .hero-buttons { width: 100%; }
@@ -17,4 +22,14 @@
     .quick-quote-form .input-group { flex-direction: column; }
     .quick-quote-form input,
     .quick-quote-form button { width: 100%; margin-bottom: 10px; }
+}
+
+@media (max-width: 640px) {
+    .preview-grid--4,
+    .preview-grid--2,
+    .hollow-compare__grid,
+    .product-mini-grid { grid-template-columns: 1fr; }
+    .catalog-hero { padding: 5rem 5vw 3rem; }
+    main > section.catalog-family { padding: 4rem 0; }
+    .catalog-family .container { padding-right: 5vw; padding-left: 5vw; }
 }

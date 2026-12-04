@@ -6,26 +6,22 @@
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/COTM_Favicon.png">
+    <link rel="apple-touch-icon" href="/images/COTM_Favicon.png">
+    <meta name="msapplication-TileImage" content="/images/COTM_Favicon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <!-- Favicon — COTM -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.png">
-    <meta name="msapplication-TileImage" content="/images/favicon.png">
     <meta name="theme-color" content="#0B0E13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-<meta name="description" content="Browse COTM photos of steel beams, RHS sections, metal sheets and rebar stock, with product details and delivery coverage across Addis Ababa and Ethiopia.">
-    <title>Steel Product Gallery | COTM Addis Ababa</title>
+<meta name="description" content="Browse COTM's steel, ceramic and sanitary product gallery. View steel sections, beams, rebar and project deliveries across Ethiopia.">
+    <title>Product Gallery | COTM Ethiopia</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-
-    <link rel="stylesheet" href="css/i18n.css">
         <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-379507869"></script>
 <script>
@@ -33,33 +29,21 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-379507869');
-
-  // Track Ethiopian language selection
-  document.addEventListener('languageChanged', function(e) {
-    gtag('event', 'language_change', {
-      'language': e.detail.language
-    });
-  });
 </script>
-    <link rel="alternate" hreflang="en" href="https://www.cotm-web.vercel.app/gallery.html">
-    <link rel="alternate" hreflang="am" href="https://www.cotm-web.vercel.app/gallery.html?lang=am">
-    <link rel="alternate" hreflang="om" href="https://www.cotm-web.vercel.app/gallery.html?lang=om">
-    <link rel="alternate" hreflang="ti" href="https://www.cotm-web.vercel.app/gallery.html?lang=ti">
-    <link rel="alternate" hreflang="x-default" href="https://www.cotm-web.vercel.app/gallery.html">
     <link rel="preload" as="image" href="images/gallery-hero.jpg" fetchpriority="high">
 
     <link rel="canonical" href="https://www.cotm-web.vercel.app/gallery.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="COTM">
-    <meta property="og:title" content="Steel Product Gallery | COTM Addis Ababa">
-    <meta property="og:description" content="Browse COTM photos of steel beams, RHS sections, metal sheets and rebar stock, with product details and delivery coverage across Addis Ababa and Ethiopia.">
+    <meta property="og:title" content="Product Gallery | COTM Ethiopia">
+    <meta property="og:description" content="Browse COTM's steel, ceramic and sanitary product gallery. View steel sections, beams, rebar and project deliveries across Ethiopia.">
     <meta property="og:url" content="https://www.cotm-web.vercel.app/gallery.html">
     <meta property="og:image" content="https://www.cotm-web.vercel.app/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:" content="summary_large_image">
-    <meta name="twitter:title" content="Steel Product Gallery | COTM Addis Ababa">
-    <meta name="twitter:description" content="Browse COTM photos of steel beams, RHS sections, metal sheets and rebar stock, with product details and delivery coverage across Addis Ababa and Ethiopia.">
+    <meta name="twitter:title" content="Product Gallery | COTM Ethiopia">
+    <meta name="twitter:description" content="Browse COTM's steel, ceramic and sanitary product gallery. View steel sections, beams, rebar and project deliveries across Ethiopia.">
     <meta name="twitter:image" content="https://www.cotm-web.vercel.app/images/og-image.jpg">
     <!--
     Per-page SEO target keywords (use naturally): steel product photos Ethiopia.
@@ -75,8 +59,8 @@
     "https://www.cotm-web.vercel.app/images/products/i-beam.jpg",
     "https://www.cotm-web.vercel.app/images/products/steel-u-beam.jpg",
     "https://www.cotm-web.vercel.app/images/products/hss-sections.jpg",
-    "https://www.cotm-web.vercel.app/images/products/steel-square-bar%2520(1).png",
-    "https://www.cotm-web.vercel.app/images/products/steel%2520pipes.jpg",
+    "https://www.cotm-web.vercel.app/images/products/steel-square-bar%20(1).png",
+    "https://www.cotm-web.vercel.app/images/products/steel%20pipes.jpg",
     "https://www.cotm-web.vercel.app/images/products/steel-coils.jpg",
     "https://www.cotm-web.vercel.app/images/products/rebar-stock.jpg",
     "https://www.cotm-web.vercel.app/images/projects/commercial-project.jpg",
@@ -90,35 +74,24 @@
     <a href="#main" class="skip-link">Skip to main content</a>
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="index.html">COTM</a>
+            <a class="navbar-brand" href="index.html"><img src="images/COTM_Logo_Web.webp" alt="COTM" width="56" height="56" decoding="async"></a>
             <button class="navbar-toggler" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html"><span data-i18n="nav.home">Home</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html"><span>Home</span></a></li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span data-i18n="nav.products">Products</span></a>
+                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span>Products</span></a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="products/steel.html"><span data-i18n="nav.steel">Steel Products</span></a></li>
-                            <li><a class="dropdown-item" href="products/distributor.html"><span data-i18n="nav.distributor">Become a Distributor</span></a></li>
+                            <li><a class="dropdown-item" href="/products.html">Full Product Catalog</a></li>
+                            <li><a class="dropdown-item" href="products/steel.html"><span>Steel Products</span></a></li>
+                            <li><a class="dropdown-item" href="products/distributor.html"><span>Become a Distributor</span></a></li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a class="nav-link active" href="gallery.html"><span data-i18n="nav.gallery">Gallery</span></a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html"><span data-i18n="nav.contact">Contact Us</span></a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html"><span data-i18n="nav.about">About</span></a></li>
-                                    <li class="nav-item dropdown language-switcher">
-                        <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Change language" data-i18n-aria-label="nav.change_language">
-                            <i class="fas fa-globe" aria-hidden="true"></i>
-                            <span class="current-lang">English</span>
-                        </button>
-                        <div class="lang-dropdown">
-                            <button class="lang-option" type="button" data-lang="en">English</button>
-                            <button class="lang-option" type="button" data-lang="am">አማርኛ</button>
-                            <button class="lang-option" type="button" data-lang="om">Afaan Oromoo</button>
-                            <button class="lang-option" type="button" data-lang="ti">ትግርኛ</button>
-                        </div>
-                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html"><span>Gallery</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><span>Contact Us</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html"><span>About</span></a></li>
 </ul>
             </div>
         </div>
@@ -130,9 +103,9 @@
         <div class="container hero-inner">
             <p class="hero-eyebrow">COTM · Addis Ababa</p>
             <h1 class="hero-title">COTM Product Gallery</h1>
-            <p class="lead hero-sub">Steel sections, beams, metal sheets, rebar and project deliveries</p>
+            <p class="lead hero-sub">Mill-certified steel, ceramic and sanitary products. Every spec sheet available on request.</p>
             <div class="hero-cta">
-                <a class="btn btn-primary btn-lg" href="products/steel.html">View Steel Products</a>
+                <a class="btn btn-primary btn-lg" href="products.html">View Product Catalog</a>
                 <a class="btn btn-outline-light btn-lg" href="products/distributor.html">Request a Quote</a>
             </div>
             <ul class="hero-trust" aria-label="COTM service highlights">
@@ -147,10 +120,12 @@
         <div class="container d-flex justify-content-center">
             <div class="gallery-filters" role="group" aria-label="Filter gallery">
                 <button type="button" class="btn btn-outline-primary filter-btn active" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="hollow" aria-pressed="false">Hollow Sections</button>
                 <button type="button" class="btn btn-outline-primary filter-btn" data-filter="beams" aria-pressed="false">Beams</button>
-                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="sections" aria-pressed="false">Steel Sections</button>
-                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="sheets-rebar" aria-pressed="false">Sheets &amp; Rebar</button>
-                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="projects" aria-pressed="false">Projects</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="solid" aria-pressed="false">Solid &amp; Rebar</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="sheets" aria-pressed="false">Sheets</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="ceramic" aria-pressed="false">Ceramic</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="sanitary" aria-pressed="false">Sanitary</button>
             </div>
         </div>
     </section>
@@ -170,23 +145,23 @@
                     <img loading="lazy" decoding="async" src="images/products/steel-u-beam.jpg" alt="U-channel steel beams for structural construction in Ethiopia" tabindex="0" role="button" aria-haspopup="dialog" width="203" height="286">
                     <div class="gallery-overlay"><h5>U-Channel Beams</h5><p class="mb-0">Best for: braces, supports and channel-type steel details.</p></div>
                 </div>
-                <div class="gallery-item" data-category="sections">
+                <div class="gallery-item" data-category="hollow">
                     <img loading="lazy" decoding="async" src="images/products/hss-sections.jpg" alt="Rectangular hollow sections (RHS) and square hollow sections (SHS) stock" tabindex="0" role="button" aria-haspopup="dialog" width="1000" height="562">
                     <div class="gallery-overlay"><h5>Hollow Sections</h5><p class="mb-0">Best for: columns, trusses and framed steelwork.</p></div>
                 </div>
-                <div class="gallery-item" data-category="sections">
+                <div class="gallery-item" data-category="solid">
                     <img loading="lazy" decoding="async" src="images/products/steel-square-bar%20(1).png" alt="Solid square steel bars in multiple sizes, COTM stock Addis Ababa" tabindex="0" role="button" aria-haspopup="dialog" width="1058" height="1076">
                     <div class="gallery-overlay"><h5>Square Steel Bars</h5><p class="mb-0">Best for: fabrication and solid-bar details.</p></div>
                 </div>
-                <div class="gallery-item" data-category="sections">
+                <div class="gallery-item" data-category="hollow">
                     <img loading="lazy" decoding="async" src="images/products/steel%20pipes.jpg" alt="Steel pipes and tubular sections for construction projects" tabindex="0" role="button" aria-haspopup="dialog" width="751" height="506">
                     <div class="gallery-overlay"><h5>Steel Pipes</h5><p class="mb-0">Best for: tubular frames and project-specific pipework.</p></div>
                 </div>
-                <div class="gallery-item" data-category="sheets-rebar">
+                <div class="gallery-item" data-category="sheets">
                     <img loading="lazy" decoding="async" src="images/products/steel-coils.jpg" alt="Galvanized steel coils and sheet metal for roofing and construction" tabindex="0" role="button" aria-haspopup="dialog" width="1167" height="702">
                     <div class="gallery-overlay"><h5>Steel Coils</h5><p class="mb-0">Best for: roofing, cladding and slit sheet processing.</p></div>
                 </div>
-                <div class="gallery-item" data-category="sheets-rebar">
+                <div class="gallery-item" data-category="solid">
                     <img loading="lazy" decoding="async" src="images/products/rebar-stock.jpg" alt="Grade 500 reinforcement rebar bundles, 10–36 mm diameters, COTM warehouse" tabindex="0" role="button" aria-haspopup="dialog" width="1058" height="1076">
                     <div class="gallery-overlay"><h5>Reinforcement Rebar</h5><p class="mb-0">Best for: Grade 500 reinforcement in the approved bar schedule.</p></div>
                 </div>
@@ -208,12 +183,18 @@
                         <h5>T-Beams</h5>
                         <p class="mb-0">Photography coming soon</p>
                     </div>
+                    <div class="gallery-item gallery-item--coming-soon" data-category="ceramic">
+                        <div class="coming-soon-inner"><i class="fas fa-image fa-3x" aria-hidden="true"></i><h5>Ceramic Tiles</h5><p class="mb-0">Photography coming soon</p></div>
+                    </div>
+                    <div class="gallery-item gallery-item--coming-soon" data-category="sanitary">
+                        <div class="coming-soon-inner"><i class="fas fa-image fa-3x" aria-hidden="true"></i><h5>Sanitary Products</h5><p class="mb-0">Photography coming soon</p></div>
+                    </div>
                 </div>
             </div>
 
             <div class="text-center mt-5">
-                <a href="products/distributor.html" class="btn btn-primary btn-lg">
-                    <i class="fas fa-file-invoice-dollar me-2"></i> Request Custom Quote
+                <a href="products.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-file-invoice-dollar me-2"></i> Browse Product Catalog
                 </a>
             </div>
         </div>
@@ -232,39 +213,50 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-4">
-                    <img src="icon.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
-                    <p data-i18n="footer.tagline">COTM steel and metal supply for construction across Ethiopia.</p>
+                    <img src="images/COTM_Icon_Transparent.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
+                    <p>COTM steel and metal supply for construction across Ethiopia.</p>
                     <div class="social-links">
                     </div>
                 </div>
                 <div class="col-md-3">
-                  <h5 data-i18n="footer.legal">Legal</h5>
+                  <h5>Legal</h5>
                   <ul class="list-unstyled">
-                      <li><a href="privacy-policy.html" class="text-light" data-i18n="footer.privacy">Privacy Policy</a></li>
-                    <li><a href="terms-conditions.html" class="text-light" data-i18n="footer.terms">Terms & Conditions</a></li>
+                      <li><a href="privacy-policy.html" class="text-light">Privacy Policy</a></li>
+                    <li><a href="terms-conditions.html" class="text-light">Terms & Conditions</a></li>
                   </ul>
                 </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="footer.quick_links">Quick Links</h5>
+                    <h5>Quick Links</h5>
                     <ul class="list-unstyled">
-                        <li><a href="index.html" class="text-light"><span data-i18n="nav.home">Home</span></a></li>
-                        <li><a href="products/steel.html" class="text-light"><span data-i18n="nav.steel">Steel Products</span></a></li>
-                        <li><a href="gallery.html" class="text-light" data-i18n="gallery.title">Product Gallery</a></li>
+                        <li><a href="index.html" class="text-light"><span>Home</span></a></li>
+                        <li><a href="products/steel.html" class="text-light"><span>Steel Products</span></a></li>
+                        <li><a href="gallery.html" class="text-light">Product Gallery</a></li>
                     </ul>
                 </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="nav.contact">Contact Us</h5>
+                    <h5>Contact Us</h5>
                     <p>Addis Ababa, Ethiopia<br>
                     Phone: +251 911 232 673
                     </p>
-                    <p class="mb-0" data-i18n="footer.rights">© 2026 COTM. All rights reserved.</p>
+                    <p class="mb-0">© 2026 COTM. All rights reserved.</p>
                 </div>
             </div>
         </div>
-    </footer>
+
+        <div class="container footer-products">
+            <h5>Products</h5>
+            <ul class="list-inline">
+                <li class="list-inline-item"><a href="/products.html#rhs">Hollow Sections</a></li>
+                <li class="list-inline-item"><a href="/products.html#beams">Beams &amp; Structural</a></li>
+                <li class="list-inline-item"><a href="/products.html#solid">Solid Steel &amp; Rebar</a></li>
+                <li class="list-inline-item"><a href="/products.html#sheets">Metal Sheets</a></li>
+                <li class="list-inline-item"><a href="/products.html#ceramic">Ceramic Tiles</a></li>
+                <li class="list-inline-item"><a href="/products.html#sanitary">Sanitary Products</a></li>
+            </ul>
+        </div>
+</footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" defer></script>
-    <script src="js/i18n.js" defer></script>
 
     <script defer src="js/main.js"></script>
 </body>

@@ -6,6 +6,12 @@ function initializeGallery() {
     const buttons = [...document.querySelectorAll('.filter-btn[data-filter]')];
     const items = [...grid.querySelectorAll('.gallery-item')];
     const imageItems = items.filter((item) => item.querySelector('img'));
+    buttons.forEach((button) => {
+        if (button.dataset.filter !== 'all' &&
+            imageItems.filter((item) => item.dataset.category === button.dataset.filter).length < 2) {
+            button.hidden = true;
+        }
+    });
     const filterValues = new Set(buttons.map((button) => button.dataset.filter));
     const hideTimers = new Map();
     let activeFilter = 'all';
@@ -182,7 +188,6 @@ document.addEventListener('DOMContentLoaded', function() {
     initializeStatCounters();
     initializeMobileNavigation();
     initializeBuyingGuides();
-    initializeFooterSupplyLinks();
     
     // Initialize carousel
     const productSlider = document.getElementById('productSlider');
@@ -194,6 +199,12 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     initializeGallery();
+    const productSelect = document.getElementById('product');
+    const requestedProduct = new URLSearchParams(window.location.search).get('product');
+    if (productSelect && requestedProduct &&
+        Array.from(productSelect.options).some((option) => option.value === requestedProduct)) {
+        productSelect.value = requestedProduct;
+    }
     
     // Form validation for custom orders (500 words limit)
     const textareas = document.querySelectorAll('textarea[maxlength]');
@@ -224,7 +235,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Form submission handling
     const forms = document.querySelectorAll(
-        'form[action*="formspree"]:not(#contactForm):not(#steelQuoteForm):not(#distributorForm)'
+        'form[action*="formspree"]:not(#contactForm):not(#steelQuoteForm):not(#distributorForm):not(#orderForm)'
     );
     forms.forEach(form => {
         form.addEventListener('submit', function(e) {
@@ -328,18 +339,6 @@ document.addEventListener('DOMContentLoaded', function() {
     };
 });
 
-function initializeFooterSupplyLinks() {
-    document.querySelectorAll('body > footer, footer.bg-dark').forEach((footer) => {
-        if (footer.querySelector('.footer-supply-line')) return;
-        const container = footer.querySelector('.container');
-        if (!container) return;
-        const line = document.createElement('p');
-        line.className = 'footer-supply-line mt-4 mb-0';
-        line.innerHTML = '<strong>COTM supplies:</strong> <a href="/products/steel.html#rebar-guide">Rebar</a> · <a href="/products/steel.html#rhs-guide">RHS</a> · <a href="/products/steel.html#i-beam-guide">I-Beams</a> · <a href="/products/steel.html#t-beam-guide">T-Beams</a> · <a href="/products/steel.html#sections-guide">Steel sections</a> · <a href="/products/steel.html#sheets-guide">Metal sheets</a>';
-        container.append(line);
-    });
-}
-
 function initializeBuyingGuides() {
     const guides = document.querySelectorAll('details.buying-guide');
     if (!guides.length) return;
@@ -430,7 +429,7 @@ function initializeMobileNavigation() {
     navbarToggler.addEventListener('click', () => {
         setOpen(!navbarCollapse.classList.contains('show'));
         if (navbarCollapse.classList.contains('show')) {
-            navbarCollapse.querySelector('.nav-link, .lang-btn')?.focus({ preventScroll: true });
+            navbarCollapse.querySelector('.nav-link')?.focus({ preventScroll: true });
         }
     });
 

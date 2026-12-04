@@ -6,13 +6,11 @@
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/COTM_Favicon.png">
+    <link rel="apple-touch-icon" href="/images/COTM_Favicon.png">
+    <meta name="msapplication-TileImage" content="/images/COTM_Favicon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <!-- Favicon — COTM -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.png">
-    <meta name="msapplication-TileImage" content="/images/favicon.png">
     <meta name="theme-color" content="#0B0E13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,8 +22,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
-
-    <link rel="stylesheet" href="../css/i18n.css">
     <link rel="stylesheet" href="../css/responsive.css">
         <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-379507869"></script>
@@ -34,19 +30,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-379507869');
-
-  // Track Ethiopian language selection
-  document.addEventListener('languageChanged', function(e) {
-    gtag('event', 'language_change', {
-      'language': e.detail.language
-    });
-  });
 </script>
-    <link rel="alternate" hreflang="en" href="https://www.cotm-web.vercel.app/products/distributor.html">
-    <link rel="alternate" hreflang="am" href="https://www.cotm-web.vercel.app/products/distributor.html?lang=am">
-    <link rel="alternate" hreflang="om" href="https://www.cotm-web.vercel.app/products/distributor.html?lang=om">
-    <link rel="alternate" hreflang="ti" href="https://www.cotm-web.vercel.app/products/distributor.html?lang=ti">
-    <link rel="alternate" hreflang="x-default" href="https://www.cotm-web.vercel.app/products/distributor.html">
     <link rel="preload" as="image" href="../images/projects/commercial-project.jpg" fetchpriority="high">
 
     <link rel="canonical" href="https://www.cotm-web.vercel.app/products/distributor.html">
@@ -94,35 +78,24 @@
     <a href="#main" class="skip-link">Skip to main content</a>
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="../index.html">COTM</a>
+            <a class="navbar-brand" href="../index.html"><img src="../images/COTM_Logo_Web.webp" alt="COTM" width="56" height="56" decoding="async"></a>
             <button class="navbar-toggler" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="../index.html"><span data-i18n="nav.home">Home</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="../index.html"><span>Home</span></a></li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle active" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span data-i18n="nav.products">Products</span></a>
+                        <a class="nav-link dropdown-toggle active" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span>Products</span></a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="steel.html"><span data-i18n="nav.steel">Steel Products</span></a></li>
-                            <li><a class="dropdown-item active" href="distributor.html"><span data-i18n="nav.distributor">Become a Distributor</span></a></li>
+                            <li><a class="dropdown-item" href="/products.html">Full Product Catalog</a></li>
+                            <li><a class="dropdown-item" href="steel.html"><span>Steel Products</span></a></li>
+                            <li><a class="dropdown-item active" href="distributor.html"><span>Become a Distributor</span></a></li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a class="nav-link" href="../gallery.html"><span data-i18n="nav.gallery">Gallery</span></a></li>
-                    <li class="nav-item"><a class="nav-link" href="../contact.html"><span data-i18n="nav.contact">Contact Us</span></a></li>
-                    <li class="nav-item"><a class="nav-link" href="../about.html"><span data-i18n="nav.about">About</span></a></li>
-                                    <li class="nav-item dropdown language-switcher">
-                        <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Change language" data-i18n-aria-label="nav.change_language">
-                            <i class="fas fa-globe" aria-hidden="true"></i>
-                            <span class="current-lang">English</span>
-                        </button>
-                        <div class="lang-dropdown">
-                            <button class="lang-option" type="button" data-lang="en">English</button>
-                            <button class="lang-option" type="button" data-lang="am">አማርኛ</button>
-                            <button class="lang-option" type="button" data-lang="om">Afaan Oromoo</button>
-                            <button class="lang-option" type="button" data-lang="ti">ትግርኛ</button>
-                        </div>
-                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../gallery.html"><span>Gallery</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="../contact.html"><span>Contact Us</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="../about.html"><span>About</span></a></li>
 </ul>
             </div>
         </div>
@@ -134,8 +107,8 @@
     <section class="hero" style="--hero-bg: url('/images/projects/commercial-project.jpg');">
         <div class="container hero-inner">
             <p class="hero-eyebrow">COTM · Addis Ababa</p>
-            <h1 class="hero-title" data-i18n="distributor.become_distributor">Sell COTM steel that closes deals</h1>
-            <p class="lead hero-sub" data-i18n="distributor.distributor_description">Stock the steel profiles contractors ask for, with account support for repeat orders</p>
+            <h1 class="hero-title">Sell COTM steel that closes deals</h1>
+            <p class="lead hero-sub">Stock the steel profiles contractors ask for, with account support for repeat orders</p>
             <div class="hero-cta">
                 <a class="btn btn-primary btn-lg" href="#distributorForm">Request distributor details — reply in 24 h</a>
                 <a class="btn btn-outline-light btn-lg" href="steel.html">View Steel Products</a>
@@ -153,8 +126,8 @@
         <div class="container">
             <div class="row mb-5">
                 <div class="col-lg-8 mx-auto text-center">
-                    <h2 class="mb-4" data-i18n="distributor.why_distribute">Build a steel supply account</h2>
-                    <p data-i18n="distributor.distributor_benefits">Join COTM's steel supplier network and grow your business with our support.</p>
+                    <h2 class="mb-4">Build a steel supply account</h2>
+                    <p>Join COTM's steel supplier network and grow your business with our support.</p>
                 </div>
             </div>
 
@@ -163,8 +136,8 @@
                     <div class="benefit- h-100 text-center">
                         <div>
                             <i class="fas fa-percentage fa-3x text-primary mb-3"></i>
-                            <h5 data-i18n="distributor.competitive_pricing">Competitive Pricing</h5>
-                            <p data-i18n="distributor.competitive_text">Attractive distributor margins and volume-based discounts</p>
+                            <h5>Competitive Pricing</h5>
+                            <p>Attractive distributor margins and volume-based discounts</p>
                         </div>
                     </div>
                 </div>
@@ -172,8 +145,8 @@
                     <div class="benefit- h-100 text-center">
                         <div>
                             <i class="fas fa-truck-loading fa-3x text-primary mb-3"></i>
-                            <h5 data-i18n="distributor.logistics_support">Logistics Support</h5>
-                            <p data-i18n="distributor.logistics_text">Assistance with delivery and supply chain management</p>
+                            <h5>Logistics Support</h5>
+                            <p>Assistance with delivery and supply chain management</p>
                         </div>
                     </div>
                 </div>
@@ -181,8 +154,8 @@
                     <div class="benefit- h-100 text-center">
                         <div>
                             <i class="fas fa-chart-line fa-3x text-primary mb-3"></i>
-                            <h5 data-i18n="distributor.marketing_support">Marketing Support</h5>
-                            <p data-i18n="distributor.marketing_text">Promotional materials and marketing collateral</p>
+                            <h5>Marketing Support</h5>
+                            <p>Promotional materials and marketing collateral</p>
                         </div>
                     </div>
                 </div>
@@ -190,8 +163,8 @@
                     <div class="benefit- h-100 text-center">
                         <div>
                             <i class="fas fa-graduation-cap fa-3x text-primary mb-3"></i>
-                            <h5 data-i18n="distributor.training">Product Training</h5>
-                            <p data-i18n="distributor.training_text">Comprehensive training on product specifications and applications</p>
+                            <h5>Product Training</h5>
+                            <p>Comprehensive training on product specifications and applications</p>
                         </div>
                     </div>
                 </div>
@@ -199,8 +172,8 @@
                     <div class="benefit- h-100 text-center">
                         <div>
                             <i class="fas fa-shield-alt fa-3x text-primary mb-3"></i>
-                            <h5 data-i18n="distributor.quality_backing">Documented product details</h5>
-                            <p data-i18n="distributor.quality_backing_text">Request the available grade and material documents for your order</p>
+                            <h5>Documented product details</h5>
+                            <p>Request the available grade and material documents for your order</p>
                         </div>
                     </div>
                 </div>
@@ -208,8 +181,8 @@
                     <div class="benefit- h-100 text-center">
                         <div>
                             <i class="fas fa-handshake fa-3x text-primary mb-3"></i>
-                            <h5 data-i18n="distributor.territory_protection">Territory Protection</h5>
-                            <p data-i18n="distributor.territory_text">Exclusive or protected sales territories</p>
+                            <h5>Territory Protection</h5>
+                            <p>Exclusive or protected sales territories</p>
                         </div>
                     </div>
                 </div>
@@ -223,8 +196,8 @@
             <div class="row">
                 <div class="col-lg-10 mx-auto">
                     <div class="application-form">
-                        <h2 class="text-center mb-4" data-i18n="distributor.distributor_application">Distributor Application Form</h2>
-                        <p class="text-center mb-5" data-i18n="distributor.application_description">Please complete all sections of this application form. Our partnership team will review and contact you within 3 business days.</p>
+                        <h2 class="text-center mb-4">Distributor Application Form</h2>
+                        <p class="text-center mb-5">Please complete all sections of this application form. Our partnership team will review and contact you within 3 business days.</p>
 
                         <!-- FORMSPREE INTEGRATION POINT -->
                         <p class="microcopy mb-3">The application takes several minutes. You can save a copy of this page before leaving. COTM uses the details to review the application and may contact you by phone or email.</p>
@@ -232,7 +205,6 @@
 
                             <!-- Formspree Hidden Fields for Better Tracking -->
                             <input type="hidden" name="_subject" value="New Distributor Application - COTM">
-                            <input type="hidden" name="_language" value="en">
                             <input type="hidden" name="_format" value="plain">
                             <input type="hidden" name="_cc" value="elnaconstructionmaterialsplc@gmail.com">
                             <input type="hidden" name="_replyto" value="elnaconstructionmaterialsplc@gmail.com">
@@ -243,47 +215,47 @@
 
                             <!-- SECTION 1: Company Information -->
                             <div class="form-section mb-5">
-                                <h4 class="section-title mb-4" data-i18n="distributor.company_information">
+                                <h4 class="section-title mb-4">
                                     <i class="fas fa-building me-2"></i>Company Information
                                 </h4>
 
                                 <div class="row g-3">
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.business_name" for="field-business-name">Business Name *</label>
+                                        <label class="form-label" for="field-business-name">Business Name *</label>
                                         <input type="text" class="form-control" name="business_name" required id="field-business-name">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.tin_number" for="field-tin-number">TIN Number *</label>
+                                        <label class="form-label" for="field-tin-number">TIN Number *</label>
                                         <input type="text" class="form-control" name="tin_number" required
                                                pattern="[0-9]{9,15}" title="9-15 digit TIN number" id="field-tin-number">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.business_registration" for="field-registration-number">Business Registration Number</label>
+                                        <label class="form-label" for="field-registration-number">Business Registration Number</label>
                                         <input type="text" class="form-control" name="registration_number" id="field-registration-number">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.year_established" for="field-year-established">Year Established *</label>
+                                        <label class="form-label" for="field-year-established">Year Established *</label>
                                         <input type="number" class="form-control" name="year_established"
                                                min="1900" max="2024" required id="field-year-established">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.business_type" for="businessType">Type of Business *</label>
+                                        <label class="form-label" for="businessType">Type of Business *</label>
                                         <select class="form-select" name="business_type" required id="businessType">
-                                            <option value="" data-i18n="distributor.select_business_type">Select Business Type</option>
-                                            <option value="sole_proprietorship" data-i18n="distributor.option.sole_proprietorship">Sole Proprietorship</option>
-                                            <option value="private_limited" data-i18n="distributor.option.private_limited">Private Limited Company</option>
-                                            <option value="partnership" data-i18n="distributor.option.partnership">Partnership</option>
-                                            <option value="plc" data-i18n="distributor.option.public_limited">Public Limited Company</option>
-                                            <option value="other" data-i18n="common.other">Other</option>
+                                            <option value="">Select Business Type</option>
+                                            <option value="sole_proprietorship">Sole Proprietorship</option>
+                                            <option value="private_limited">Private Limited Company</option>
+                                            <option value="partnership">Partnership</option>
+                                            <option value="plc">Public Limited Company</option>
+                                            <option value="other">Other</option>
                                         </select>
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.ownership" for="field-ownership">Ownership Type</label>
+                                        <label class="form-label" for="field-ownership">Ownership Type</label>
                                         <select class="form-select" name="ownership" id="field-ownership">
-                                            <option value="" data-i18n="distributor.select_ownership">Select Ownership</option>
-                                            <option value="local" data-i18n="distributor.option.local">100% Local</option>
-                                            <option value="joint_venture" data-i18n="distributor.option.joint_venture">Joint Venture</option>
-                                            <option value="foreign" data-i18n="distributor.option.foreign">Foreign Owned</option>
+                                            <option value="">Select Ownership</option>
+                                            <option value="local">100% Local</option>
+                                            <option value="joint_venture">Joint Venture</option>
+                                            <option value="foreign">Foreign Owned</option>
                                         </select>
                                     </div>
                                 </div>
@@ -291,59 +263,59 @@
 
                             <!-- SECTION 2: Contact Information -->
                             <div class="form-section mb-5">
-                                <h4 class="section-title mb-4" data-i18n="distributor.contact_information">
+                                <h4 class="section-title mb-4">
                                     <i class="fas fa-address- me-2"></i>Contact Information
                                 </h4>
 
                                 <div class="row g-3">
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.contact_person" for="field-contact-person">Contact Person *</label>
+                                        <label class="form-label" for="field-contact-person">Contact Person *</label>
                                         <input type="text" class="form-control" name="contact_person" required id="field-contact-person">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.position" for="field-position">Position/Title *</label>
+                                        <label class="form-label" for="field-position">Position/Title *</label>
                                         <input type="text" class="form-control" name="position" required id="field-position">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.email" for="field-email">Email Address *</label>
+                                        <label class="form-label" for="field-email">Email Address *</label>
                                         <input type="email" class="form-control" name="email" required id="field-email">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.phone" for="field-phone">Phone Number *</label>
+                                        <label class="form-label" for="field-phone">Phone Number *</label>
                                         <input type="tel" class="form-control" name="phone" required
                                                pattern="[0-9+]{10,15}" id="field-phone">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.alternative_phone" for="field-alternative-phone">Alternative Phone</label>
+                                        <label class="form-label" for="field-alternative-phone">Alternative Phone</label>
                                         <input type="tel" class="form-control" name="alternative_phone" id="field-alternative-phone">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.whatsapp" for="field-whatsapp">WhatsApp Number</label>
+                                        <label class="form-label" for="field-whatsapp">WhatsApp Number</label>
                                         <input type="tel" class="form-control" name="whatsapp" id="field-whatsapp">
                                     </div>
                                     <div class="col-12">
-                                        <label class="form-label" data-i18n="distributor.business_address" for="field-business-address">Business Address *</label>
+                                        <label class="form-label" for="field-business-address">Business Address *</label>
                                         <textarea class="form-control" name="business_address" rows="3" required id="field-business-address"></textarea>
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.city" for="field-city">City/Town *</label>
+                                        <label class="form-label" for="field-city">City/Town *</label>
                                         <input type="text" class="form-control" name="city" required id="field-city">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.region" for="field-region">Region *</label>
+                                        <label class="form-label" for="field-region">Region *</label>
                                         <select class="form-select" name="region" required id="field-region">
-                                            <option value="" data-i18n="distributor.select_region">Select Region</option>
-                                            <option value="addis_ababa" data-i18n="place.addis_ababa">Addis Ababa</option>
-                                            <option value="oromia" data-i18n="place.oromia">Oromia</option>
-                                            <option value="amhara" data-i18n="place.amhara">Amhara</option>
-                                            <option value="tigray" data-i18n="place.tigray">Tigray</option>
-                                            <option value="snnpr" data-i18n="place.snnpr">SNNPR</option>
-                                            <option value="afar" data-i18n="place.afar">Afar</option>
-                                            <option value="benishangul" data-i18n="place.benishangul_gumuz">Benishangul-Gumuz</option>
-                                            <option value="gambela" data-i18n="place.gambela">Gambela</option>
-                                            <option value="harari" data-i18n="place.harari">Harari</option>
-                                            <option value="diredawa" data-i18n="place.dire_dawa">Dire Dawa</option>
-                                            <option value="somali" data-i18n="place.somali">Somali</option>
+                                            <option value="">Select Region</option>
+                                            <option value="addis_ababa">Addis Ababa</option>
+                                            <option value="oromia">Oromia</option>
+                                            <option value="amhara">Amhara</option>
+                                            <option value="tigray">Tigray</option>
+                                            <option value="snnpr">SNNPR</option>
+                                            <option value="afar">Afar</option>
+                                            <option value="benishangul">Benishangul-Gumuz</option>
+                                            <option value="gambela">Gambela</option>
+                                            <option value="harari">Harari</option>
+                                            <option value="diredawa">Dire Dawa</option>
+                                            <option value="somali">Somali</option>
                                         </select>
                                     </div>
                                 </div>
@@ -351,44 +323,44 @@
 
                             <!-- SECTION 3: Business Operations -->
                             <div class="form-section mb-5">
-                                <h4 class="section-title mb-4" data-i18n="distributor.business_operations">
+                                <h4 class="section-title mb-4">
                                     <i class="fas fa-chart-bar me-2"></i>Business Operations
                                 </h4>
 
                                 <div class="row g-3">
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.current_business" for="field-current-business">Current Business Activities *</label>
+                                        <label class="form-label" for="field-current-business">Current Business Activities *</label>
                                         <textarea class="form-control" name="current_business" rows="3" required id="field-current-business"></textarea>
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.years_experience" for="field-years-experience">Years in Construction Materials *</label>
+                                        <label class="form-label" for="field-years-experience">Years in Construction Materials *</label>
                                         <select class="form-select" name="years_experience" required id="field-years-experience">
-                                            <option value="" data-i18n="distributor.select_years">Select Years</option>
-                                            <option value="0-2" data-i18n="distributor.option.years_0_2">0-2 years</option>
-                                            <option value="3-5" data-i18n="distributor.option.years_3_5">3-5 years</option>
-                                            <option value="6-10" data-i18n="distributor.option.years_6_10">6-10 years</option>
-                                            <option value="10+" data-i18n="distributor.option.years_10_plus">10+ years</option>
+                                            <option value="">Select Years</option>
+                                            <option value="0-2">0-2 years</option>
+                                            <option value="3-5">3-5 years</option>
+                                            <option value="6-10">6-10 years</option>
+                                            <option value="10+">10+ years</option>
                                         </select>
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.storage_capacity" for="field-storage-capacity">Storage Capacity (m²) *</label>
+                                        <label class="form-label" for="field-storage-capacity">Storage Capacity (m²) *</label>
                                         <input type="number" class="form-control" name="storage_capacity" min="0" required id="field-storage-capacity">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.warehouse_type" for="field-warehouse-type">Warehouse Type *</label>
+                                        <label class="form-label" for="field-warehouse-type">Warehouse Type *</label>
                                         <select class="form-select" name="warehouse_type" required id="field-warehouse-type">
-                                            <option value="" data-i18n="distributor.select_warehouse">Select Warehouse Type</option>
-                                            <option value="owned" data-i18n="distributor.option.owned">Owned</option>
-                                            <option value="rented" data-i18n="distributor.option.rented">Rented</option>
-                                            <option value="shared" data-i18n="distributor.option.shared">Shared Space</option>
+                                            <option value="">Select Warehouse Type</option>
+                                            <option value="owned">Owned</option>
+                                            <option value="rented">Rented</option>
+                                            <option value="shared">Shared Space</option>
                                         </select>
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.delivery_vehicles" for="field-delivery-vehicles">Delivery Vehicles Owned</label>
+                                        <label class="form-label" for="field-delivery-vehicles">Delivery Vehicles Owned</label>
                                         <input type="number" class="form-control" name="delivery_vehicles" min="0" id="field-delivery-vehicles">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.staff_count" for="field-staff-count">Number of Staff</label>
+                                        <label class="form-label" for="field-staff-count">Number of Staff</label>
                                         <input type="number" class="form-control" name="staff_count" min="0" id="field-staff-count">
                                     </div>
                                 </div>
@@ -396,50 +368,50 @@
 
                             <!-- SECTION 4: Product Interest -->
                             <div class="form-section mb-5">
-                                <h4 class="section-title mb-4" data-i18n="distributor.product_interest">
+                                <h4 class="section-title mb-4">
                                     <i class="fas fa-boxes me-2"></i>Product Interest
                                 </h4>
 
                                 <div class="row g-3">
                                     <div class="col-12">
-                                        <label class="form-label" data-i18n="distributor.interested_products" for="steelSectionsCheck">Products You're Interested In Distributing *</label>
+                                        <label class="form-label" for="steelSectionsCheck">Products You're Interested In Distributing *</label>
                                         <div class="form-check mb-2">
                                             <input class="form-check-input" type="checkbox" name="products[]" value="steel_sections" id="steelSectionsCheck">
-                                            <label class="form-check-label" for="steelSectionsCheck" data-i18n="distributor.option.steel_sections">Steel Sections (RHS / I-Beams / T-Beams / Metal Sheet)</label>
+                                            <label class="form-check-label" for="steelSectionsCheck">Steel Sections (RHS / I-Beams / T-Beams / Metal Sheet)</label>
                                         </div>
                                         <div class="form-check mb-2">
                                             <input class="form-check-input" type="checkbox" name="products[]" value="rebar_reinforcement" id="rebarCheck">
-                                            <label class="form-check-label" for="rebarCheck" data-i18n="distributor.option.rebar">Rebar &amp; Reinforcement</label>
+                                            <label class="form-check-label" for="rebarCheck">Rebar &amp; Reinforcement</label>
                                         </div>
                                         <div class="form-check mb-2">
                                             <input class="form-check-input" type="checkbox" name="products[]" value="all_products" id="allCheck">
-                                            <label class="form-check-label" for="allCheck" data-i18n="distributor.all_products">All Products</label>
+                                            <label class="form-check-label" for="allCheck">All Products</label>
                                         </div>
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.target_market" for="field-target-market">Target Market *</label>
+                                        <label class="form-label" for="field-target-market">Target Market *</label>
                                         <select class="form-select" name="target_market" required id="field-target-market">
-                                            <option value="" data-i18n="distributor.select_market">Select Target Market</option>
-                                            <option value="contractors" data-i18n="distributor.option.contractors">Contractors & Builders</option>
-                                            <option value="government" data-i18n="distributor.option.government">Government Projects</option>
-                                            <option value="retail" data-i18n="distributor.option.retail">Retail Customers</option>
-                                            <option value="wholesale" data-i18n="distributor.option.wholesale">Wholesale to Retailers</option>
-                                            <option value="industrial" data-i18n="distributor.option.industrial">Industrial Clients</option>
-                                            <option value="mixed" data-i18n="distributor.option.mixed">Mixed Market</option>
+                                            <option value="">Select Target Market</option>
+                                            <option value="contractors">Contractors & Builders</option>
+                                            <option value="government">Government Projects</option>
+                                            <option value="retail">Retail Customers</option>
+                                            <option value="wholesale">Wholesale to Retailers</option>
+                                            <option value="industrial">Industrial Clients</option>
+                                            <option value="mixed">Mixed Market</option>
                                         </select>
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.expected_volume" for="field-expected-volume">Expected Monthly Volume (ETB) *</label>
+                                        <label class="form-label" for="field-expected-volume">Expected Monthly Volume (ETB) *</label>
                                         <select class="form-select" name="expected_volume" required id="field-expected-volume">
-                                            <option value="" data-i18n="distributor.select_volume">Select Expected Volume</option>
-                                            <option value="0-500k" data-i18n="distributor.option.volume_500k">Up to 500,000 ETB</option>
-                                            <option value="500k-1m" data-i18n="distributor.option.volume_1m">500,000 - 1 Million ETB</option>
-                                            <option value="1m-5m" data-i18n="distributor.option.volume_5m">1 - 5 Million ETB</option>
-                                            <option value="5m+" data-i18n="distributor.option.volume_over_5m">5 Million+ ETB</option>
+                                            <option value="">Select Expected Volume</option>
+                                            <option value="0-500k">Up to 500,000 ETB</option>
+                                            <option value="500k-1m">500,000 - 1 Million ETB</option>
+                                            <option value="1m-5m">1 - 5 Million ETB</option>
+                                            <option value="5m+">5 Million+ ETB</option>
                                         </select>
                                     </div>
                                     <div class="col-12">
-                                        <label class="form-label" data-i18n="distributor.geographic_coverage" for="field-geographic-coverage">Geographic Coverage *</label>
+                                        <label class="form-label" for="field-geographic-coverage">Geographic Coverage *</label>
                                         <textarea class="form-control" name="geographic_coverage" rows="2" required
                                                   placeholder="List the cities, towns, or regions you plan to cover" id="field-geographic-coverage"></textarea>
                                     </div>
@@ -448,33 +420,33 @@
 
                             <!-- SECTION 5: Financial Information -->
                             <div class="form-section mb-5">
-                                <h4 class="section-title mb-4" data-i18n="distributor.financial_information">
+                                <h4 class="section-title mb-4">
                                     <i class="fas fa-file-invoice-dollar me-2"></i>Financial Information
                                 </h4>
 
                                 <div class="row g-3">
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.bank_name" for="field-bank-name">Bank Name</label>
+                                        <label class="form-label" for="field-bank-name">Bank Name</label>
                                         <input type="text" class="form-control" name="bank_name" id="field-bank-name">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.account_number" for="field-account-number">Account Number</label>
+                                        <label class="form-label" for="field-account-number">Account Number</label>
                                         <input type="text" class="form-control" name="account_number" id="field-account-number">
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.credit_references" for="field-credit-references">Credit References</label>
+                                        <label class="form-label" for="field-credit-references">Credit References</label>
                                         <textarea class="form-control" name="credit_references" rows="3"
                                                   placeholder="List any supplier credit references" id="field-credit-references"></textarea>
                                     </div>
                                     <div class="col-md-6">
-                                        <label class="form-label" data-i18n="distributor.payment_terms" for="field-payment-terms">Preferred Payment Terms</label>
+                                        <label class="form-label" for="field-payment-terms">Preferred Payment Terms</label>
                                         <select class="form-select" name="payment_terms" id="field-payment-terms">
-                                            <option value="" data-i18n="distributor.select_payment">Select Payment Terms</option>
-                                            <option value="cash" data-i18n="distributor.option.cod">Cash on Delivery</option>
-                                            <option value="7days" data-i18n="distributor.option.credit_7">7 Days Credit</option>
-                                            <option value="15days" data-i18n="distributor.option.credit_15">15 Days Credit</option>
-                                            <option value="30days" data-i18n="distributor.option.credit_30">30 Days Credit</option>
-                                            <option value="negotiable" data-i18n="distributor.option.negotiable">Negotiable</option>
+                                            <option value="">Select Payment Terms</option>
+                                            <option value="cash">Cash on Delivery</option>
+                                            <option value="7days">7 Days Credit</option>
+                                            <option value="15days">15 Days Credit</option>
+                                            <option value="30days">30 Days Credit</option>
+                                            <option value="negotiable">Negotiable</option>
                                         </select>
                                     </div>
                                 </div>
@@ -482,20 +454,20 @@
 
                             <!-- SECTION 6: References & Uploads -->
                             <div class="form-section mb-5">
-                                <h4 class="section-title mb-4" data-i18n="distributor.references_uploads">
+                                <h4 class="section-title mb-4">
                                     <i class="fas fa-paperclip me-2"></i>References & Supporting Documents
                                 </h4>
 
                                 <div class="row g-3">
                                     <div class="col-12">
-                                        <label class="form-label" data-i18n="distributor.business_references" for="field-business-references">Business References</label>
+                                        <label class="form-label" for="field-business-references">Business References</label>
                                         <textarea class="form-control" name="business_references" rows="3"
                                                   placeholder="List at least two business references with contact information" id="field-business-references"></textarea>
                                     </div>
                                     <div class="col-12">
                                         <div class="alert alert-info">
                                             <i class="fas fa-info-circle me-2"></i>
-                                            <span data-i18n="distributor.upload_note">Please upload supporting documents (TIN certificate, business license, etc.)</span>
+                                            <span>Please upload supporting documents (TIN certificate, business license, etc.)</span>
                                         </div>
                                     </div>
 
@@ -503,21 +475,21 @@
                                     <div class="col-12 custom-order-box">
                                         <div class="custom-order-header">
                                             <i class="fas fa-cloud-upload-alt"></i>
-                                            <h5 data-i18n="distributor.upload_documents">Upload Supporting Documents</h5>
+                                            <h5>Upload Supporting Documents</h5>
                                         </div>
                                         <div class="custom-order-body">
-                                            <p class="text-muted mb-3" data-i18n="distributor.upload_instructions">Upload TIN certificate, business license, trade license, and any other relevant documents:</p>
+                                            <p class="text-muted mb-3">Upload TIN certificate, business license, trade license, and any other relevant documents:</p>
 
                                             <div class="file-upload-container">
                                                 <div class="file-dropzone">
                                                     <i class="fas fa-cloud-upload-alt fa-3x mb-3 text-primary"></i>
-                                                    <h6 data-i18n="distributor.upload_files">Upload Your Documents</h6>
-                                                    <p class="text-muted" data-i18n="distributor.drag_drop">Drag & drop files here or click to browse</p>
-                                                    <p class="small text-muted" data-i18n="distributor.file_types">Supports: PDF, JPG, PNG, Word, Excel</p>
-                                                    <p class="small text-muted" data-i18n="distributor.file_limit">Max file size: 10MB | Max files: 5</p>
+                                                    <h6>Upload Your Documents</h6>
+                                                    <p class="text-muted">Drag & drop files here or click to browse</p>
+                                                    <p class="small text-muted">Supports: PDF, JPG, PNG, Word, Excel</p>
+                                                    <p class="small text-muted">Max file size: 10MB | Max files: 5</p>
 
                                                     <button type="button" class="browse-btn">
-                                                        <i class="fas fa-folder-open me-2"></i> <span data-i18n="distributor.browse_files">Browse Files</span>
+                                                        <i class="fas fa-folder-open me-2"></i> <span>Browse Files</span>
                                                     </button>
                                                     <label class="visually-hidden" for="distributorAttachments">Supporting documents</label>
                                                     <input id="distributorAttachments" type="file" class="file-input" name="attachment[]" multiple
@@ -534,18 +506,18 @@
 
                             <!-- SECTION 7: Additional Information -->
                             <div class="form-section mb-5">
-                                <h4 class="section-title mb-4" data-i18n="distributor.additional_information">
+                                <h4 class="section-title mb-4">
                                     <i class="fas fa-comment-alt me-2"></i>Additional Information
                                 </h4>
 
                                 <div class="row g-3">
                                     <div class="col-12">
-                                        <label class="form-label" data-i18n="distributor.why_distributor" for="field-why-distributor">Why should we select you as a distributor? *</label>
+                                        <label class="form-label" for="field-why-distributor">Why should we select you as a distributor? *</label>
                                         <textarea class="form-control" name="why_distributor" rows="4" required
                                                   placeholder="Describe your competitive advantages, market knowledge, and distribution capabilities" id="field-why-distributor"></textarea>
                                     </div>
                                     <div class="col-12">
-                                        <label class="form-label" data-i18n="distributor.additional_comments" for="field-additional-comments">Additional Comments or Questions</label>
+                                        <label class="form-label" for="field-additional-comments">Additional Comments or Questions</label>
                                         <textarea class="form-control" name="additional_comments" rows="3" id="field-additional-comments"></textarea>
                                     </div>
                                 </div>
@@ -557,7 +529,7 @@
                                     <div class="form-check">
                                         <input class="form-check-input" type="checkbox" name="agree_terms" id="agreeTerms" required>
                                         <label class="form-check-label" for="agreeTerms">
-                                            <span data-i18n="distributor.agree_distributor_terms">
+                                            <span>
                                                 I certify that the information provided is accurate and complete. I agree to COTM's terms and conditions for distributors.
                                             </span>
                                         </label>
@@ -565,10 +537,10 @@
                                 </div>
 
                                 <div class="col-12 text-center mt-4">
-                                    <button type="submit" class="btn btn-primary btn-lg px-5" data-i18n="distributor.submit_application">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5">
                                         <i class="fas fa-paper-plane me-2"></i>Send application — reply in 24 h
                                     </button>
-                                    <button type="reset" class="btn btn-outline-secondary btn-lg ms-3" data-i18n="distributor.reset_form">
+                                    <button type="reset" class="btn btn-outline-secondary btn-lg ms-3">
                                         <i class="fas fa-redo me-2"></i>Reset Form
                                     </button>
                                 </div>
@@ -585,36 +557,36 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-8 mx-auto text-center">
-                    <h3 class="mb-4" data-i18n="distributor.application_process">Application Process</h3>
+                    <h3 class="mb-4">Application Process</h3>
                     <div class="process-steps">
                         <div class="row">
                             <div class="col-md-4">
                                 <div class="step">
                                     <div class="step-number">1</div>
-                                    <h5 data-i18n="distributor.step1">Send application — reply in 24 h</h5>
-                                    <p data-i18n="distributor.step1_desc">Complete and submit this form</p>
+                                    <h5>Send application — reply in 24 h</h5>
+                                    <p>Complete and submit this form</p>
                                 </div>
                             </div>
                             <div class="col-md-4">
                                 <div class="step">
                                     <div class="step-number">2</div>
-                                    <h5 data-i18n="distributor.step2">Review & Interview</h5>
-                                    <p data-i18n="distributor.step2_desc">Our team reviews and schedules interview</p>
+                                    <h5>Review & Interview</h5>
+                                    <p>Our team reviews and schedules interview</p>
                                 </div>
                             </div>
                             <div class="col-md-4">
                                 <div class="step">
                                     <div class="step-number">3</div>
-                                    <h5 data-i18n="distributor.step3">Agreement & Onboarding</h5>
-                                    <p data-i18n="distributor.step3_desc">Sign distributor agreement and begin training</p>
+                                    <h5>Agreement & Onboarding</h5>
+                                    <p>Sign distributor agreement and begin training</p>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <div class="mt-5">
-                        <h5 data-i18n="distributor.questions">Questions?</h5>
-                        <p  data-i18n="distributor.distribution_contact">Contact our Distribution Department</p>
+                        <h5>Questions?</h5>
+                        <p>Contact our Distribution Department</p>
                         <p>
                             <i class="fas fa-phone text-primary me-2"></i> +251 911 232 673<br>
                             <i class="fas fa-envelope text-primary me-2"></i> elnaconstructionmaterialsplc@gmail.com
@@ -638,38 +610,49 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-4">
-                    <img src="../icon.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
-                    <p data-i18n="footer.tagline">COTM steel and metal supply for construction across Ethiopia.</p>
+                    <img src="../images/COTM_Icon_Transparent.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
+                    <p>COTM steel and metal supply for construction across Ethiopia.</p>
                 </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="distributor.distribution_dept">Distribution Department</h5>
+                    <h5>Distribution Department</h5>
                     <p>Phone: +251 911 232 673<br>
                     Email: elnaconstructionmaterialsplc@gmail.com</p>
                 </div>
                 <div class="col-md-3">
-                    <h5 data-i18n="footer.legal">Legal</h5>
+                    <h5>Legal</h5>
                     <ul class="list-unstyled">
-                        <li><a href="../privacy-policy.html" class="text-light" data-i18n="footer.privacy">Privacy Policy</a></li>
-                      <li><a href="../terms-conditions.html" class="text-light" data-i18n="footer.terms">Terms & Conditions</a></li>
+                        <li><a href="../privacy-policy.html" class="text-light">Privacy Policy</a></li>
+                      <li><a href="../terms-conditions.html" class="text-light">Terms & Conditions</a></li>
                     </ul>
                   </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="footer.quick_links">Quick Links</h5>
+                    <h5>Quick Links</h5>
                     <ul class="list-unstyled">
-                        <li><a href="../index.html" class="text-light" data-i18n="nav.home"><span data-i18n="nav.home">Home</span></a></li>
-                        <li><a href="steel.html" class="text-light" data-i18n="nav.steel">Steel & Rebar</a></li>
-                        <li><a href="../gallery.html" class="text-light" data-i18n="nav.gallery"><span data-i18n="nav.gallery">Gallery</span></a></li>
-                        <li><a href="../contact.html" class="text-light" data-i18n="nav.contact">Contact</a></li>
+                        <li><a href="../index.html" class="text-light"><span>Home</span></a></li>
+                        <li><a href="steel.html" class="text-light">Steel & Rebar</a></li>
+                        <li><a href="../gallery.html" class="text-light"><span>Gallery</span></a></li>
+                        <li><a href="../contact.html" class="text-light">Contact</a></li>
                     </ul>
                 </div>
             </div>
             <hr class="bg-light">
-            <p class="text-center mb-0" data-i18n="footer.rights">© 2026 COTM. All rights reserved.</p>
+            <p class="text-center mb-0">© 2026 COTM. All rights reserved.</p>
         </div>
-    </footer>
+
+        <div class="container footer-products">
+            <h5>Products</h5>
+            <ul class="list-inline">
+                <li class="list-inline-item"><a href="/products.html#rhs">Hollow Sections</a></li>
+                <li class="list-inline-item"><a href="/products.html#beams">Beams &amp; Structural</a></li>
+                <li class="list-inline-item"><a href="/products.html#solid">Solid Steel &amp; Rebar</a></li>
+                <li class="list-inline-item"><a href="/products.html#sheets">Metal Sheets</a></li>
+                <li class="list-inline-item"><a href="/products.html#ceramic">Ceramic Tiles</a></li>
+                <li class="list-inline-item"><a href="/products.html#sanitary">Sanitary Products</a></li>
+            </ul>
+        </div>
+</footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" defer></script>
-        <script src="../js/i18n.js" defer></script>
 <script src="../js/distributor-form.js" defer></script>
     <script src="../js/file-upload.js" defer></script>
     <script defer src="../js/main.js"></script>

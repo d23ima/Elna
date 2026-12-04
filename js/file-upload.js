@@ -21,10 +21,6 @@
         else window.cotmShowToast(message, type);
     }
 
-    function translate(key, fallback) {
-        return window.i18n && window.i18n.isReady ? window.i18n.t(key) : fallback;
-    }
-
     function extensionOf(file) {
         const dot = file.name.lastIndexOf('.');
         return dot < 0 ? '' : file.name.slice(dot + 1).toLowerCase();
@@ -65,7 +61,6 @@
             }
 
             this.dropzone.tabIndex = 0;
-            this.dropzone.dataset.i18nAriaLabel = 'distributor.file_upload_area';
             this.dropzone.setAttribute('aria-label', 'File upload area');
             if (!this.dropzone.querySelector('.fa-cloud-upload-alt')) {
                 const icon = document.createElement('i');
@@ -74,11 +69,10 @@
                 this.dropzone.prepend(icon);
             }
 
-            let prompt = this.dropzone.querySelector('[data-i18n="distributor.drag_drop"]');
+            let prompt = this.dropzone.querySelector('.file-upload-prompt');
             if (!prompt) {
                 prompt = document.createElement('p');
                 prompt.className = 'file-upload-prompt';
-                prompt.dataset.i18n = 'distributor.drag_drop';
                 this.dropzone.append(prompt);
             }
             prompt.textContent = 'Drag files here or click';
@@ -88,7 +82,6 @@
                 browseButton = document.createElement('button');
                 browseButton.type = 'button';
                 browseButton.className = 'btn btn-outline-primary browse-btn';
-                browseButton.dataset.i18n = 'distributor.browse_files';
                 browseButton.textContent = 'Browse Files';
                 this.dropzone.append(browseButton);
             }
@@ -98,7 +91,6 @@
             this.input.multiple = true;
             this.input.accept = FILE_ACCEPT;
             this.input.classList.add('visually-hidden');
-            this.input.dataset.i18nAriaLabel = 'distributor.choose_files';
             this.input.setAttribute('aria-label', 'Choose files to attach');
 
             this.list = this.container.querySelector('.file-list');
@@ -120,7 +112,6 @@
             if (!note) {
                 note = document.createElement('small');
                 note.className = 'text-muted file-upload-fallback d-block mt-2';
-                note.dataset.i18n = 'distributor.attachment_free_tier_note';
                 note.textContent = 'If you are on our free-tier submission service, please email your files directly to elnaconstructionmaterialsplc@gmail.com and reference your submission. We are upgrading to enable automatic attachments.';
                 this.dropzone.append(note);
             }
@@ -162,20 +153,18 @@
             newFiles.forEach((file) => {
                 const extension = extensionOf(file);
                 if (!ALLOWED_EXTENSIONS.has(extension)) {
-                    notify(translate('upload.type_not_allowed', '{filename}: file type is not allowed.')
-                        .replace('{filename}', file.name), 'error');
+                    notify(`${file.name}: file type is not allowed.`, 'error');
                     return;
                 }
                 if (file.size > MAX_FILE_SIZE) {
-                    notify(translate('upload.file_too_large', '{filename}: files must be 10 MB or smaller.')
-                        .replace('{filename}', file.name), 'error');
+                    notify(`${file.name}: files must be 10 MB or smaller.`, 'error');
                     return;
                 }
                 if (updated.some((existing) =>
                     existing.name === file.name && existing.size === file.size && existing.lastModified === file.lastModified
                 )) return;
                 if (updated.length >= MAX_FILES) {
-                    notify(translate('upload.max_files', 'You can attach a maximum of 5 files.'), 'error');
+                    notify('You can attach a maximum of 5 files.', 'error');
                     return;
                 }
                 updated.push(file);
@@ -189,7 +178,7 @@
             if (typeof DataTransfer === 'undefined') {
                 this.input.value = '';
                 if (this.selectedFiles.length) {
-                    notify(translate('upload.file_list_unsupported', 'This browser cannot update the selected file list. Please choose your files again.'), 'error');
+                    notify('This browser cannot update the selected file list. Please choose your files again.', 'error');
                     this.selectedFiles = [];
                 }
                 return;
@@ -216,20 +205,18 @@
                 remove.type = 'button';
                 remove.className = 'btn btn-sm btn-outline-danger';
                 remove.dataset.removeIndex = String(index);
-                remove.dataset.i18n = 'upload.remove';
-                remove.setAttribute('aria-label', `${translate('upload.remove', 'Remove')} ${file.name}`);
-                remove.textContent = translate('upload.remove', 'Remove');
+                remove.setAttribute('aria-label', `Remove ${file.name}`);
+                remove.textContent = 'Remove';
                 item.append(description, remove);
                 this.list.append(item);
             });
-            this.counter.textContent = `${this.selectedFiles.length}/${MAX_FILES} ${translate('upload.files', 'files')}`;
+            this.counter.textContent = `${this.selectedFiles.length}/${MAX_FILES} files`;
         }
 
         validateFileSizes() {
             const oversized = Array.from(this.input.files || []).find((file) => file.size > MAX_FILE_SIZE);
             if (!oversized) return true;
-            notify(translate('upload.file_too_large', '{filename}: files must be 10 MB or smaller.')
-                .replace('{filename}', oversized.name), 'error');
+            notify(`${oversized.name}: files must be 10 MB or smaller.`, 'error');
             this.dropzone.focus();
             return false;
         }
@@ -252,9 +239,6 @@
         forms.forEach((form) => {
             form.addEventListener('submit', function (event) {
                 if (!window.validateUploadedFileSizes(form)) event.preventDefault();
-            });
-            document.addEventListener('languageChanged', function () {
-                handlers.forEach((handler) => handler.renderFiles());
             });
         });
     }

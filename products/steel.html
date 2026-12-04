@@ -6,13 +6,11 @@
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/COTM_Favicon.png">
+    <link rel="apple-touch-icon" href="/images/COTM_Favicon.png">
+    <meta name="msapplication-TileImage" content="/images/COTM_Favicon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <!-- Favicon — COTM -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.png">
-    <meta name="msapplication-TileImage" content="/images/favicon.png">
     <meta name="theme-color" content="#0B0E13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,8 +24,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
-
-    <link rel="stylesheet" href="../css/i18n.css">
         <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-379507869"></script>
 <script>
@@ -35,19 +31,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-379507869');
-
-  // Track Ethiopian language selection
-  document.addEventListener('languageChanged', function(e) {
-    gtag('event', 'language_change', {
-      'language': e.detail.language
-    });
-  });
 </script>
-    <link rel="alternate" hreflang="en" href="https://www.cotm-web.vercel.app/products/steel.html">
-    <link rel="alternate" hreflang="am" href="https://www.cotm-web.vercel.app/products/steel.html?lang=am">
-    <link rel="alternate" hreflang="om" href="https://www.cotm-web.vercel.app/products/steel.html?lang=om">
-    <link rel="alternate" hreflang="ti" href="https://www.cotm-web.vercel.app/products/steel.html?lang=ti">
-    <link rel="alternate" hreflang="x-default" href="https://www.cotm-web.vercel.app/products/steel.html">
     <link rel="preload" as="image" href="../images/products/steel-beams.jpg" fetchpriority="high">
 
     <link rel="canonical" href="https://www.cotm-web.vercel.app/products/steel.html">
@@ -181,35 +165,24 @@
     <!-- Replace the entire nav section with: -->
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
     <div class="container">
-        <a class="navbar-brand" href="../index.html">COTM</a>
+        <a class="navbar-brand" href="../index.html"><img src="../images/COTM_Logo_Web.webp" alt="COTM" width="56" height="56" decoding="async"></a>
         <button class="navbar-toggler" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="../index.html"><span data-i18n="nav.home">Home</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="../index.html"><span>Home</span></a></li>
                 <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle active" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span data-i18n="nav.products">Products</span></a>
+                    <a class="nav-link dropdown-toggle active" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span>Products</span></a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item active" href="steel.html"><span data-i18n="nav.steel">Steel Products</span></a></li>
-                        <li><a class="dropdown-item" href="distributor.html"><span data-i18n="nav.distributor">Become a Distributor</span></a></li>
+                            <li><a class="dropdown-item" href="/products.html">Full Product Catalog</a></li>
+                        <li><a class="dropdown-item active" href="steel.html"><span>Steel Products</span></a></li>
+                        <li><a class="dropdown-item" href="distributor.html"><span>Become a Distributor</span></a></li>
                     </ul>
                 </li>
-                <li class="nav-item"><a class="nav-link" href="../gallery.html"><span data-i18n="nav.gallery">Gallery</span></a></li>
-                <li class="nav-item"><a class="nav-link" href="../contact.html"><span data-i18n="nav.contact">Contact Us</span></a></li>
-                <li class="nav-item"><a class="nav-link" href="../about.html"><span data-i18n="nav.about">About</span></a></li>
-                                <li class="nav-item dropdown language-switcher">
-                        <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Change language" data-i18n-aria-label="nav.change_language">
-                            <i class="fas fa-globe" aria-hidden="true"></i>
-                            <span class="current-lang">English</span>
-                        </button>
-                        <div class="lang-dropdown">
-                            <button class="lang-option" type="button" data-lang="en">English</button>
-                            <button class="lang-option" type="button" data-lang="am">አማርኛ</button>
-                            <button class="lang-option" type="button" data-lang="om">Afaan Oromoo</button>
-                            <button class="lang-option" type="button" data-lang="ti">ትግርኛ</button>
-                        </div>
-                    </li>
+                <li class="nav-item"><a class="nav-link" href="../gallery.html"><span>Gallery</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="../contact.html"><span>Contact Us</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="../about.html"><span>About</span></a></li>
 </ul>
         </div>
     </div>
@@ -221,8 +194,8 @@
     <section class="hero" style="--hero-bg: url('/images/products/steel-beams.jpg');">
         <div class="container hero-inner">
             <p class="hero-eyebrow">COTM · Addis Ababa</p>
-            <h1 class="hero-title" data-i18n="steel.title">Steel sections and rebar for your project specification</h1>
-            <p class="lead hero-sub" data-i18n="steel.intro">Choose the profile, grade and length; then request one firm quote for the full order.</p>
+            <h1 class="hero-title">Steel sections and rebar for your project specification</h1>
+            <p class="lead hero-sub">Choose the profile, grade and length; then request one firm quote for the full order.</p>
             <div class="hero-cta">
                 <a class="btn btn-primary btn-lg" href="#steelQuoteForm">Request a Steel Quote</a>
                 <a class="btn btn-outline-light btn-lg" href="../gallery.html">View Product Gallery</a>
@@ -240,27 +213,27 @@
         <div class="container">
             <div class="row mb-5">
                 <div class="specs-head">
-                    <h2 class="mb-4" data-i18n="steel.range">Our Steel Product Range</h2>
-                    <p data-i18n="steel.certification_intro">We supply certified steel products meeting Ethiopian Standards Agency (ESA) and international specifications for construction projects across Ethiopia.</p>
+                    <h2 class="mb-4">Our Steel Product Range</h2>
+                    <p>We supply certified steel products meeting Ethiopian Standards Agency (ESA) and international specifications for construction projects across Ethiopia.</p>
                 </div>
             </div>
 
             <!-- Rebar Section -->
             <div class="product-category mb-5">
-                <h3 class="category-title" data-i18n="steel.rebar_heading"><i class="fas fa-grip-lines-vertical text-primary me-2"></i> Reinforcing Steel (Rebar)</h3>
-                <p class="category-description" data-i18n="steel.rebar_description">High-yield strength rebar for concrete reinforcement in columns, beams, slabs, and foundations.</p>
+                <h3 class="category-title"><i class="fas fa-grip-lines-vertical text-primary me-2"></i> Reinforcing Steel (Rebar)</h3>
+                <p class="category-description">High-yield strength rebar for concrete reinforcement in columns, beams, slabs, and foundations.</p>
 
                 <div class="table-responsive">
                     <table class="table">
                         <caption class="visually-hidden">Rebar diameters, weights, grades and standard lengths</caption>
                         <thead class="table-dark">
                             <tr>
-                                <th data-i18n="steel.bar_size">Bar Size</th>
-                                <th data-i18n="steel.diameter">Diameter (mm)</th>
-                                <th data-i18n="steel.weight">Weight (kg/m)</th>
-                                <th data-i18n="steel.grade">Grade</th>
-                                <th data-i18n="steel.standard_length">Standard Length</th>
-                                <th data-i18n="steel.applications">Applications</th>
+                                <th>Bar Size</th>
+                                <th>Diameter (mm)</th>
+                                <th>Weight (kg/m)</th>
+                                <th>Grade</th>
+                                <th>Standard Length</th>
+                                <th>Applications</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -363,7 +336,7 @@
                             <div class="grade-">
                                 <div>
                                     <h6>Grade 500</h6>
-                                    <p data-i18n="steel.grade_500_description">High-yield strength (500 MPa) - Standard for modern construction</p>
+                                    <p>High-yield strength (500 MPa) - Standard for modern construction</p>
                                 </div>
                             </div>
                         </div>
@@ -371,7 +344,7 @@
                             <div class="grade-">
                                 <div>
                                     <h6>Grade 400</h6>
-                                    <p data-i18n="steel.grade_400_description">Reinforcing steel grade for construction applications</p>
+                                    <p>Reinforcing steel grade for construction applications</p>
                                 </div>
                             </div>
                         </div>
@@ -379,7 +352,7 @@
                             <div class="grade-">
                                 <div>
                                     <h6>Epoxy-Coated</h6>
-                                    <p data-i18n="steel.epoxy_description">Corrosion-resistant for marine environments and bridges</p>
+                                    <p>Corrosion-resistant for marine environments and bridges</p>
                                 </div>
                             </div>
                         </div>
@@ -389,12 +362,12 @@
 
             <!-- 2. Rectangular Hollow Sections -->
             <div class="product-category mb-5">
-                <h3 class="category-title" data-i18n="steel.rhs_heading"><i class="fas fa-vector-square text-primary me-2"></i> Rectangular Hollow Sections (RHS)</h3>
+                <h3 class="category-title"><i class="fas fa-vector-square text-primary me-2"></i> Rectangular Hollow Sections (RHS)</h3>
                 <div class="table-responsive">
                     <table class="table">
                         <caption class="visually-hidden">RHS sizes, wall thicknesses, weights and standard lengths</caption>
                         <thead class="table-dark">
-                            <tr><th data-i18n="steel.size_mm">Size (mm)</th><th data-i18n="steel.wall_thickness">Wall Thickness (mm)</th><th data-i18n="steel.weight">Weight (kg/m)</th><th data-i18n="steel.standard_length">Standard Length</th></tr>
+                            <tr><th>Size (mm)</th><th>Wall Thickness (mm)</th><th>Weight (kg/m)</th><th>Standard Length</th></tr>
                         </thead>
                         <tbody>
 <tr><td>400x200</td><td>10.0 / 12.0 / 12.5</td><td>—</td><td>12m</td></tr><tr><td>300x200</td><td>8.0 / 10.0 / 12.0</td><td>—</td><td>12m</td></tr><tr><td>250x150</td><td>6.0 / 8.0 / 10.0 / 12.0</td><td>—</td><td>12m</td></tr><tr><td>200x150</td><td>6.0 / 8.0 / 10.0</td><td>—</td><td>12m</td></tr><tr><td>200x100</td><td>5.0 / 6.0 / 8.0 / 10.0</td><td>—</td><td>12m</td></tr><tr><td>180x100</td><td>5.0 / 6.0 / 8.0</td><td>—</td><td>12m</td></tr><tr><td>150x100</td><td>4.0 / 5.0 / 6.0 / 8.0</td><td>—</td><td>12m</td></tr><tr><td>150x75</td><td>4.0 / 5.0 / 6.0 / 8.0</td><td>—</td><td>12m</td></tr><tr><td>120x80</td><td>3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr><tr><td>120x60</td><td>3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr><tr><td>100x60</td><td>3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr><tr><td>100x50</td><td>2.5 / 3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr><tr><td>80x40</td><td>2.5 / 3.0 / 4.0 / 5.0</td><td>—</td><td>6m</td></tr><tr><td>60x40</td><td>2.0 / 2.5 / 3.0 / 4.0</td><td>—</td><td>6m</td></tr><tr><td>60x30</td><td>2.0 / 2.5 / 3.0 / 4.0</td><td>—</td><td>6m</td></tr><tr><td>50x25</td><td>1.6 / 2.0 / 2.5 / 3.0</td><td>—</td><td>6m</td></tr><tr><td>40x20</td><td>1.6 / 2.0 / 2.5</td><td>—</td><td>6m</td></tr>
@@ -432,12 +405,12 @@
 
             <!-- 3. I-Beams -->
             <div class="product-category mb-5">
-                <h3 class="category-title" data-i18n="steel.ibeam_heading"><i class="fas fa-grip-lines text-primary me-2"></i> I-Beams (Universal Beams &amp; Columns)</h3>
+                <h3 class="category-title"><i class="fas fa-grip-lines text-primary me-2"></i> I-Beams (Universal Beams &amp; Columns)</h3>
                 <div class="table-responsive">
                     <table class="table">
                         <caption class="visually-hidden">I-beam designations and dimensions</caption>
                         <thead class="table-dark">
-                            <tr><th data-i18n="steel.designation">Designation</th><th data-i18n="steel.depth">Depth (mm)</th><th data-i18n="steel.flange_width">Flange Width (mm)</th><th data-i18n="steel.web_thickness">Web Thickness (mm)</th><th data-i18n="steel.weight">Weight (kg/m)</th><th data-i18n="steel.length">Length</th></tr>
+                            <tr><th>Designation</th><th>Depth (mm)</th><th>Flange Width (mm)</th><th>Web Thickness (mm)</th><th>Weight (kg/m)</th><th>Length</th></tr>
                         </thead>
                         <tbody>
 <tr><td>IPE 600</td><td>600</td><td>220</td><td>12.0</td><td>122.4</td><td>12m</td></tr><tr><td>IPE 500</td><td>500</td><td>200</td><td>10.2</td><td>90.7</td><td>12m</td></tr><tr><td>IPE 400</td><td>400</td><td>180</td><td>8.6</td><td>66.3</td><td>12m</td></tr><tr><td>IPE 360</td><td>360</td><td>170</td><td>8.0</td><td>57.1</td><td>12m</td></tr><tr><td>IPE 300</td><td>300</td><td>150</td><td>7.1</td><td>42.2</td><td>12m</td></tr><tr><td>IPE 270</td><td>270</td><td>135</td><td>6.6</td><td>36.1</td><td>12m</td></tr><tr><td>IPE 240</td><td>240</td><td>120</td><td>6.2</td><td>30.7</td><td>12m</td></tr><tr><td>IPE 220</td><td>220</td><td>110</td><td>5.9</td><td>26.2</td><td>12m</td></tr><tr><td>IPE 200</td><td>200</td><td>100</td><td>5.6</td><td>22.4</td><td>6m, 12m</td></tr><tr><td>IPE 180</td><td>180</td><td>91</td><td>5.3</td><td>18.8</td><td>6m, 12m</td></tr><tr><td>IPE 160</td><td>160</td><td>82</td><td>5.0</td><td>15.8</td><td>6m, 12m</td></tr><tr><td>IPE 140</td><td>140</td><td>73</td><td>4.7</td><td>12.9</td><td>6m, 12m</td></tr><tr><td>IPE 120</td><td>120</td><td>64</td><td>4.4</td><td>10.4</td><td>6m, 12m</td></tr><tr><td>IPE 100</td><td>100</td><td>55</td><td>4.1</td><td>8.1</td><td>6m, 12m</td></tr>
@@ -473,12 +446,12 @@
 
             <!-- 4. T-Beams -->
             <div class="product-category mb-5">
-                <h3 class="category-title" data-i18n="steel.tbeam_heading"><i class="fas fa-grip-lines text-primary me-2"></i> T-Beams</h3>
+                <h3 class="category-title"><i class="fas fa-grip-lines text-primary me-2"></i> T-Beams</h3>
                 <div class="table-responsive">
                     <table class="table">
                         <caption class="visually-hidden">T-beam designations and dimensions</caption>
                         <thead class="table-dark">
-                            <tr><th data-i18n="steel.designation">Designation</th><th data-i18n="steel.depth">Depth (mm)</th><th data-i18n="steel.flange_width">Flange Width (mm)</th><th data-i18n="steel.web_thickness">Web Thickness (mm)</th><th data-i18n="steel.weight">Weight (kg/m)</th><th data-i18n="steel.length">Length</th></tr>
+                            <tr><th>Designation</th><th>Depth (mm)</th><th>Flange Width (mm)</th><th>Web Thickness (mm)</th><th>Weight (kg/m)</th><th>Length</th></tr>
                         </thead>
                         <tbody>
                             <tr><td>TB-100</td><td>—</td><td>—</td><td>—</td><td>—</td><td>6m, 12m</td></tr>
@@ -515,12 +488,12 @@
 
             <!-- 5. General Steel Sections -->
             <div class="product-category mb-5">
-                <h3 class="category-title" data-i18n="steel.sections_heading"><i class="fas fa-th text-primary me-2"></i> Steel Sections — Angles, Channels, Bars</h3>
+                <h3 class="category-title"><i class="fas fa-th text-primary me-2"></i> Steel Sections — Angles, Channels, Bars</h3>
                 <div class="table-responsive">
                     <table class="table">
                         <caption class="visually-hidden">Steel angles, channels, bars and size ranges</caption>
                         <thead class="table-dark">
-                            <tr><th data-i18n="steel.type">Type</th><th data-i18n="steel.size_range">Size Range</th><th data-i18n="steel.thickness">Thickness</th><th data-i18n="steel.length">Length</th></tr>
+                            <tr><th>Type</th><th>Size Range</th><th>Thickness</th><th>Length</th></tr>
                         </thead>
                         <tbody>
                             <tr><td>Equal Angle (L)</td><td>20x20 to 200x200 mm</td><td>3–20 mm</td><td>6m, 12m</td></tr>
@@ -554,13 +527,13 @@
 
             <!-- 6. Metal Sheets -->
             <div class="product-category mb-5">
-                <h3 class="category-title" data-i18n="steel.metal_sheets_heading"><i class="fas fa-layer-group text-primary me-2"></i> Metal Sheets</h3>
-                <p><strong>Choose by job:</strong> roofing → GI or PPGI; fabrication → CR or HR; wet or corrosive exposure → confirm coating and stainless grade with the engineer.</p><h4 data-i18n="steel.sheet_types">Sheet Types</h4>
+                <h3 class="category-title"><i class="fas fa-layer-group text-primary me-2"></i> Metal Sheets</h3>
+                <p><strong>Choose by job:</strong> roofing → GI or PPGI; fabrication → CR or HR; wet or corrosive exposure → confirm coating and stainless grade with the engineer.</p><h4>Sheet Types</h4>
                 <div class="table-responsive">
                     <table class="table">
                         <caption class="visually-hidden">Metal sheet types, thicknesses, sizes and finishes</caption>
                         <thead class="table-dark">
-                            <tr><th data-i18n="steel.type">Type</th><th data-i18n="steel.thickness">Thickness</th><th data-i18n="steel.standard_sheet_sizes">Standard Sheet Sizes</th><th data-i18n="steel.finish">Finish</th></tr>
+                            <tr><th>Type</th><th>Thickness</th><th>Standard Sheet Sizes</th><th>Finish</th></tr>
                         </thead>
                         <tbody>
                             <tr><td>Galvanized (GI)</td><td>0.3–3.0 mm</td><td>1000x2000, 1220x2440, 1500x3000</td><td>Zinc-coated</td></tr>
@@ -578,7 +551,7 @@
                     <table class="table">
                         <caption class="visually-hidden">Applicable steel standards and grades</caption>
                         <thead class="table-dark">
-                            <tr><th data-i18n="steel.standard">Standard</th><th data-i18n="steel.applicable_to">Applicable to</th><th data-i18n="steel.grade">Grade</th></tr>
+                            <tr><th>Standard</th><th>Applicable to</th><th>Grade</th></tr>
                         </thead>
                         <tbody>
                             <tr><td>ASTM A653</td><td>Galvanized</td><td>CS, FS, DS, SS</td></tr>
@@ -590,7 +563,7 @@
                         </tbody>
                     </table>
                 </div>
-                <p data-i18n="steel.coils_note">Coils and slit-to-width service available — request in quote form.</p>
+                <p>Coils and slit-to-width service available — request in quote form.</p>
                 <details class="buying-guide mt-3" open>
                     <summary>Metal sheet buying guide and common questions</summary>
                     <div class="pt-3">
@@ -612,7 +585,7 @@
 
             <!-- Quote Form -->
             <div class="quote-form-section">
-                <h3 class="text-center mb-4" data-i18n="steel.quote_title">Request a firm steel quote</h3><p class="text-center mb-3">Include the grade, size and quantity. COTM aims to reply within 24 business hours. Your details are used only for this request.</p>
+                <h3 class="text-center mb-4">Request a firm steel quote</h3><p class="text-center mb-3">Include the grade, size and quantity. COTM aims to reply within 24 business hours. Your details are used only for this request.</p>
                 <form id="steelQuoteForm" class="row g-3" action="https://formspree.io/f/mjggvjja" method="POST" enctype="multipart/form-data">
                     <input type="hidden" name="_subject" value="COTM Steel Quote Request">
                     <input type="hidden" name="_next" value="https://www.cotm-web.vercel.app/thank-you.html">
@@ -620,81 +593,81 @@
                     <input type="hidden" name="_format" value="plain">
                     <input type="hidden" name="_gotcha" value="">
                     <div class="col-md-6">
-                        <label class="form-label" for="fullName" data-i18n="contact.full_name">Full Name *</label>
+                        <label class="form-label" for="fullName">Full Name *</label>
                         <input id="fullName" name="full_name" type="text" class="form-control" required>
                     </div>
                     <div class="col-md-6">
-                        <label class="form-label" for="company" data-i18n="steel.company">Company/Organization</label>
+                        <label class="form-label" for="company">Company/Organization</label>
                         <input id="company" name="company" type="text" class="form-control">
                     </div>
                     <div class="col-md-6">
-                        <label class="form-label" for="email" data-i18n="steel.email">Email *</label>
+                        <label class="form-label" for="email">Email *</label>
                         <input id="email" name="email" type="email" class="form-control" required>
                     </div>
                     <div class="col-md-6">
-                        <label class="form-label" for="phone" data-i18n="steel.phone">Phone *</label>
+                        <label class="form-label" for="phone">Phone *</label>
                         <input id="phone" name="phone" type="tel" class="form-control" pattern="(\+251|0)[79][0-9]{8}" required>
                     </div>
                     <div class="col-md-6">
-                        <label class="form-label" for="projectLocation" data-i18n="steel.project_location">Project Location *</label>
+                        <label class="form-label" for="projectLocation">Project Location *</label>
                         <select id="projectLocation" name="project_location" class="form-select" required>
-                            <option value="" data-i18n="steel.select_location">Select Location</option>
-                            <option value="Addis Ababa" data-i18n="place.addis_ababa">Addis Ababa</option>
-                            <option value="Adama (Nazret)" data-i18n="place.adama">Adama (Nazret)</option>
-                            <option value="Bahir Dar" data-i18n="place.bahir_dar">Bahir Dar</option>
-                            <option value="Mekelle" data-i18n="place.mekelle">Mekelle</option>
-                            <option value="Hawassa" data-i18n="place.hawassa">Hawassa</option>
-                            <option value="Dire Dawa" data-i18n="place.dire_dawa">Dire Dawa</option>
-                            <option value="Other Regional City" data-i18n="steel.other_city">Other Regional City</option>
+                            <option value="">Select Location</option>
+                            <option value="Addis Ababa">Addis Ababa</option>
+                            <option value="Adama (Nazret)">Adama (Nazret)</option>
+                            <option value="Bahir Dar">Bahir Dar</option>
+                            <option value="Mekelle">Mekelle</option>
+                            <option value="Hawassa">Hawassa</option>
+                            <option value="Dire Dawa">Dire Dawa</option>
+                            <option value="Other Regional City">Other Regional City</option>
                         </select>
                     </div>
                     <div class="col-md-6">
-                        <label class="form-label" for="steelCategory" data-i18n="steel.product_category">Product Category *</label>
+                        <label class="form-label" for="steelCategory">Product Category *</label>
                         <select class="form-select" id="steelCategory" name="category" required>
-                            <option value="" data-i18n="steel.select_category">Select Category</option>
-                            <option value="rebar" data-i18n="steel.rebar">Rebar</option>
-                            <option value="rhs" data-i18n="steel.rhs">RHS (Rectangular Hollow Section)</option>
-                            <option value="i-beam" data-i18n="steel.ibeam">I-Beam</option>
-                            <option value="t-beam" data-i18n="steel.tbeam">T-Beam</option>
-                            <option value="metal-sheet" data-i18n="steel.metal_sheet">Metal Sheet</option>
-                            <option value="angles-channels" data-i18n="steel.angles_channels">Angles &amp; Channels</option>
-                            <option value="plates-coils" data-i18n="steel.plates_coils">Plates &amp; Coils</option>
-                            <option value="other" data-i18n="common.other">Other</option>
+                            <option value="">Select Category</option>
+                            <option value="rebar">Rebar</option>
+                            <option value="rhs">RHS (Rectangular Hollow Section)</option>
+                            <option value="i-beam">I-Beam</option>
+                            <option value="t-beam">T-Beam</option>
+                            <option value="metal-sheet">Metal Sheet</option>
+                            <option value="angles-channels">Angles &amp; Channels</option>
+                            <option value="plates-coils">Plates &amp; Coils</option>
+                            <option value="other">Other</option>
                         </select>
                     </div>
                     <div class="col-12" id="productDetails"></div>
                     <div class="col-md-6">
-                        <label class="form-label" for="quantity" data-i18n="steel.quantity">Quantity *</label>
+                        <label class="form-label" for="quantity">Quantity *</label>
                         <input id="quantity" name="quantity" type="number" class="form-control" min="1" required>
                     </div>
                     <div class="col-md-6">
-                        <label class="form-label" for="quantityUnit" data-i18n="steel.quantity_unit">Quantity Unit *</label>
+                        <label class="form-label" for="quantityUnit">Quantity Unit *</label>
                         <select id="quantityUnit" name="quantity_unit" class="form-select" required>
-                            <option value="" data-i18n="steel.select_unit">Select Unit</option>
-                            <option value="Metric Tons (MT)" data-i18n="steel.metric_tons">Metric Tons (MT)</option>
-                            <option value="Linear Meters" data-i18n="steel.linear_meters">Linear Meters</option>
-                            <option value="Pieces" data-i18n="steel.pieces">Pieces</option>
-                            <option value="Sheets" data-i18n="steel.sheets">Sheets</option>
-                            <option value="Bundles" data-i18n="steel.bundles">Bundles</option>
-                            <option value="Square Meters" data-i18n="steel.square_meters">Square Meters</option>
+                            <option value="">Select Unit</option>
+                            <option value="Metric Tons (MT)">Metric Tons (MT)</option>
+                            <option value="Linear Meters">Linear Meters</option>
+                            <option value="Pieces">Pieces</option>
+                            <option value="Sheets">Sheets</option>
+                            <option value="Bundles">Bundles</option>
+                            <option value="Square Meters">Square Meters</option>
                         </select>
                     </div>
                     <div class="col-12">
-                        <label class="form-label" for="customMessage" data-i18n="steel.additional_requirements">Additional Requirements</label>
+                        <label class="form-label" for="customMessage">Additional Requirements</label>
                         <textarea id="customMessage" name="custom_message" class="form-control" rows="3" placeholder="If your exact spec is not listed, describe it here or attach a file."></textarea>
                     </div>
                     <div class="col-12">
-                        <label class="form-label" for="fileAttachment" data-i18n="steel.attachment">Drawing or specification file</label>
+                        <label class="form-label" for="fileAttachment">Drawing or specification file</label>
                         <input id="fileAttachment" type="file" name="attachment[]" class="form-control" multiple accept=".pdf,.xls,.xlsx,.dwg,.jpg,.jpeg,.png">
                     </div>
                     <div class="col-12">
                         <div class="form-check">
                             <input id="agreeTerms" class="form-check-input" name="agree_terms" type="checkbox" value="yes" required>
-                            <label class="form-check-label" for="agreeTerms" data-i18n="steel.consent">I agree to receive quotes and information from COTM.</label>
+                            <label class="form-check-label" for="agreeTerms">I agree to receive quotes and information from COTM.</label>
                         </div>
                     </div>
                     <div class="col-12 text-center">
-                        <button type="submit" class="btn btn-primary btn-lg" data-i18n="steel.submit">Request quote — reply in 24 h</button>
+                        <button type="submit" class="btn btn-primary btn-lg">Request quote — reply in 24 h</button>
                     </div>
                 </form>
             </div>
@@ -714,27 +687,27 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-4">
-                    <img src="../icon.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
-                    <p data-i18n="footer.tagline">COTM steel and metal supply for construction across Ethiopia.</p>
+                    <img src="../images/COTM_Icon_Transparent.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
+                    <p>COTM steel and metal supply for construction across Ethiopia.</p>
                 </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="steel.contact_department">Contact Steel Department</h5>
+                    <h5>Contact Steel Department</h5>
                     <p>Phone: +251 911 232 673<br>
                     Email: &#101;lnaconstructionmaterials@gmail.com</p>
                 </div>
                 <div class="col-md-3">
-                    <h5 data-i18n="footer.legal">Legal</h5>
+                    <h5>Legal</h5>
                     <ul class="list-unstyled">
-                        <li><a href="../privacy-policy.html" class="text-light" data-i18n="footer.privacy">Privacy Policy</a></li>
-                        <li><a href="../terms-conditions.html" class="text-light" data-i18n="footer.terms">Terms &amp; Conditions</a></li>
+                        <li><a href="../privacy-policy.html" class="text-light">Privacy Policy</a></li>
+                        <li><a href="../terms-conditions.html" class="text-light">Terms &amp; Conditions</a></li>
                     </ul>
                   </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="footer.quick_links">Quick Links</h5>
+                    <h5>Quick Links</h5>
                     <ul class="list-unstyled">
-                        <li><a href="../index.html" class="text-light"><span data-i18n="nav.home">Home</span></a></li>
-                        <li><a href="../gallery.html" class="text-light"><span data-i18n="nav.gallery">Gallery</span></a></li>
-                        <li><a href="distributor.html" class="text-light"><span data-i18n="nav.distributor">Become a Distributor</span></a></li>
+                        <li><a href="../index.html" class="text-light"><span>Home</span></a></li>
+                        <li><a href="../gallery.html" class="text-light"><span>Gallery</span></a></li>
+                        <li><a href="distributor.html" class="text-light"><span>Become a Distributor</span></a></li>
                     </ul>
                 </div>
             </div>
@@ -749,12 +722,23 @@
                 </ul>
             </section>
             <hr class="bg-light">
-            <p class="text-center mb-0" data-i18n="footer.rights">© 2026 COTM. All rights reserved.</p>
+            <p class="text-center mb-0">© 2026 COTM. All rights reserved.</p>
         </div>
-    </footer>
+
+        <div class="container footer-products">
+            <h5>Products</h5>
+            <ul class="list-inline">
+                <li class="list-inline-item"><a href="/products.html#rhs">Hollow Sections</a></li>
+                <li class="list-inline-item"><a href="/products.html#beams">Beams &amp; Structural</a></li>
+                <li class="list-inline-item"><a href="/products.html#solid">Solid Steel &amp; Rebar</a></li>
+                <li class="list-inline-item"><a href="/products.html#sheets">Metal Sheets</a></li>
+                <li class="list-inline-item"><a href="/products.html#ceramic">Ceramic Tiles</a></li>
+                <li class="list-inline-item"><a href="/products.html#sanitary">Sanitary Products</a></li>
+            </ul>
+        </div>
+</footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" defer></script>
-        <script src="../js/i18n.js" defer></script>
 <script src="../js/steel-form.js" defer></script>
     <script src="../js/file-upload.js" defer></script>
     <script defer src="../js/main.js"></script>

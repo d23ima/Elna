@@ -3,6 +3,8 @@
   "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/products", "destination": "/products.html", "permanent": true },
+    { "source": "/order", "destination": "/order.html", "permanent": false },
     { "source": "/steel", "destination": "/products/steel.html", "permanent": true },
     { "source": "/gallery", "destination": "/gallery.html", "permanent": true },
     { "source": "/contact", "destination": "/contact.html", "permanent": true },

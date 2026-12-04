@@ -6,13 +6,11 @@
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/COTM_Favicon.png">
+    <link rel="apple-touch-icon" href="/images/COTM_Favicon.png">
+    <meta name="msapplication-TileImage" content="/images/COTM_Favicon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <!-- Favicon — COTM -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.png">
-    <meta name="msapplication-TileImage" content="/images/favicon.png">
     <meta name="theme-color" content="#0B0E13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,8 +22,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-
-    <link rel="stylesheet" href="css/i18n.css">
     <link rel="stylesheet" href="css/responsive.css">
         <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-379507869"></script>
@@ -34,19 +30,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-379507869');
-
-  // Track Ethiopian language selection
-  document.addEventListener('languageChanged', function(e) {
-    gtag('event', 'language_change', {
-      'language': e.detail.language
-    });
-  });
 </script>
-    <link rel="alternate" hreflang="en" href="https://www.cotm-web.vercel.app/about.html">
-    <link rel="alternate" hreflang="am" href="https://www.cotm-web.vercel.app/about.html?lang=am">
-    <link rel="alternate" hreflang="om" href="https://www.cotm-web.vercel.app/about.html?lang=om">
-    <link rel="alternate" hreflang="ti" href="https://www.cotm-web.vercel.app/about.html?lang=ti">
-    <link rel="alternate" hreflang="x-default" href="https://www.cotm-web.vercel.app/about.html">
     <link rel="preload" as="image" href="images/warehouse-exterior.jpg" fetchpriority="high">
 
     <link rel="canonical" href="https://www.cotm-web.vercel.app/about.html">
@@ -100,34 +84,23 @@
     <a href="#main" class="skip-link">Skip to main content</a>
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="index.html">COTM</a>
+            <a class="navbar-brand" href="index.html"><img src="images/COTM_Logo_Web.webp" alt="COTM" width="56" height="56" decoding="async"></a>
             <button class="navbar-toggler" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html"><span data-i18n="nav.home">Home</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html"><span>Home</span></a></li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span data-i18n="nav.products">Products</span></a>
+                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span>Products</span></a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="products/steel.html"><span data-i18n="nav.steel">Steel Products</span></a></li>
-                            <li><a class="dropdown-item" href="products/distributor.html"><span data-i18n="nav.distributor">Become a Distributor</span></a></li>
+                            <li><a class="dropdown-item" href="/products.html">Full Product Catalog</a></li>
+                            <li><a class="dropdown-item" href="products/steel.html"><span>Steel Products</span></a></li>
+                            <li><a class="dropdown-item" href="products/distributor.html"><span>Become a Distributor</span></a></li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a class="nav-link active" href="gallery.html"><span data-i18n="nav.gallery">Gallery</span></a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html"><span data-i18n="nav.about">About</span></a></li>
-                                    <li class="nav-item dropdown language-switcher">
-                        <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Change language" data-i18n-aria-label="nav.change_language">
-                            <i class="fas fa-globe" aria-hidden="true"></i>
-                            <span class="current-lang">English</span>
-                        </button>
-                        <div class="lang-dropdown">
-                            <button class="lang-option" type="button" data-lang="en">English</button>
-                            <button class="lang-option" type="button" data-lang="am">አማርኛ</button>
-                            <button class="lang-option" type="button" data-lang="om">Afaan Oromoo</button>
-                            <button class="lang-option" type="button" data-lang="ti">ትግርኛ</button>
-                        </div>
-                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html"><span>Gallery</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html"><span>About</span></a></li>
 </ul>
             </div>
         </div>
@@ -138,10 +111,10 @@
     <section class="hero" style="--hero-bg: url('/images/warehouse-exterior.jpg');">
         <div class="container hero-inner">
             <p class="hero-eyebrow">COTM · Addis Ababa</p>
-            <h1 class="hero-title" data-i18n="about.about_us">About COTM</h1>
-            <p class="lead hero-sub" data-i18n="about.about_description">Find the RHS, beams, rebar and sheet for your next construction order</p>
+            <h1 class="hero-title">About COTM</h1>
+            <p class="lead hero-sub">Find the RHS, beams, rebar and sheet for your next construction order</p>
             <div class="hero-cta">
-                <a class="btn btn-primary btn-lg" href="products/steel.html">Explore Steel Products</a>
+                <a class="btn btn-primary btn-lg" href="products.html">Explore Product Catalog</a>
                 <a class="btn btn-outline-light btn-lg" href="contact.html">Contact Our Team</a>
             </div>
             <ul class="hero-trust" aria-label="COTM service highlights">
@@ -157,10 +130,12 @@
         <div class="container">
             <div class="row align-items-center mb-5">
                 <div class="col-md-6">
-                    <h2 class="mb-4" data-i18n="about.our_story">What we supply</h2>
-                    <p data-i18n="about.story_text_1">COTM supplies steel and metal products for construction buyers in Addis Ababa and across Ethiopia. Start with the stock, section and grade you need, then confirm availability and delivery.</p>
-                    <p data-i18n="about.story_text_2">COTM serves construction buyers with RHS, beams, rebar, sheet and steel sections. The range and current stock should be confirmed for each quote.</p>
-                    <p data-i18n="about.story_text_3">Today, we serve clients across Ethiopia, from individual homeowners to large-scale contractors and government projects, always maintaining our commitment to grade, stock and delivery details.</p>
+                    <h2 class="mb-4">What we supply</h2>
+                    <p>COTM is a supplier of steel and building finishing materials. We carry RHS, SHS, CHS and EHS hollow sections, IPE I-beams, HEA/HEB H-beams, T-beams, angles, channels, round/square/flat solid bars, Grade 500 rebar, metal sheets, ceramic tiles, and sanitary products for commercial and residential facilities. All steel is mill-certified to Ethiopian, ASTM or European standards, and ships with documentation for your engineer's file.</p>
+                    <div class="product-mini-grid" aria-label="Product families">
+                        <div>Hollow Sections</div><div>Beams &amp; Structural</div><div>Solid Steel &amp; Rebar</div>
+                        <div>Metal Sheets</div><div>Ceramic Tiles</div><div>Sanitary Products</div>
+                    </div>
                 </div>
                 <div class="col-md-6">
                     <img src="images/warehouse-exterior.jpg" alt="Our Warehouse" class="img-fluid rounded shadow" loading="lazy" decoding="async" width="1024" height="1536">
@@ -173,8 +148,8 @@
                     <div class="h-100 border-primary">
                         <div class="text-center">
                             <i class="fas fa-bullseye fa-3x text-primary mb-3"></i>
-                            <h3 data-i18n="about.our_mission">Our Mission</h3>
-                            <p data-i18n="about.mission_text">Support construction planning with clearly specified steel and metal products, documented grades and delivery details. Request the applicable material documents for each order.</p>
+                            <h3>Our Mission</h3>
+                            <p>Support construction planning with clearly specified steel and metal products, documented grades and delivery details. Request the applicable material documents for each order.</p>
                         </div>
                     </div>
                 </div>
@@ -182,8 +157,8 @@
                     <div class="h-100 border-primary">
                         <div class="text-center">
                             <i class="fas fa-eye fa-3x text-primary mb-3"></i>
-                            <h3 data-i18n="about.our_vision">Our Vision</h3>
-                            <p data-i18n="about.vision_text">Make COTM a clear, practical steel supply account for contractors and project buyers through accurate specifications, order updates and repeat-order support.</p>
+                            <h3>Our Vision</h3>
+                            <p>Make COTM a clear, practical steel supply account for contractors and project buyers through accurate specifications, order updates and repeat-order support.</p>
                         </div>
                     </div>
                 </div>
@@ -192,34 +167,34 @@
             <!-- Values -->
             <div class="row mb-5">
                 <div class="col-12">
-                    <h2 class="text-center mb-5" data-i18n="about.our_values">How COTM works</h2>
+                    <h2 class="text-center mb-5">How COTM works</h2>
                 </div>
                 <div class="col-md-3 text-center mb-4">
                     <div class="value-icon">
                         <i class="fas fa-medal fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.quality">Specification control</h5>
-                        <p data-i18n="about.quality_text">Check the required grade and material documents against the project specification before purchase.</p>
+                        <h5>Specification control</h5>
+                        <p>Check the required grade and material documents against the project specification before purchase.</p>
                     </div>
                 </div>
                 <div class="col-md-3 text-center mb-4">
                     <div class="value-icon">
                         <i class="fas fa-handshake fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.integrity">Integrity</h5>
-                        <p data-i18n="about.integrity_text">Honest business practices and transparent dealings with all customers and partners.</p>
+                        <h5>Integrity</h5>
+                        <p>Honest business practices and transparent dealings with all customers and partners.</p>
                     </div>
                 </div>
                 <div class="col-md-3 text-center mb-4">
                     <div class="value-icon">
                         <i class="fas fa-users fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.customer_focus">Customer Focus</h5>
-                        <p data-i18n="about.customer_text">Understanding and meeting the unique needs of each client, from small projects to large developments.</p>
+                        <h5>Customer Focus</h5>
+                        <p>Understanding and meeting the unique needs of each client, from small projects to large developments.</p>
                     </div>
                 </div>
                 <div class="col-md-3 text-center mb-4">
                     <div class="value-icon">
                         <i class="fas fa-truck-fast fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.reliability">Delivery planning</h5>
-                        <p data-i18n="about.reliability_text">Stock, vehicle access and unloading details are confirmed before dispatch.</p>
+                        <h5>Delivery planning</h5>
+                        <p>Stock, vehicle access and unloading details are confirmed before dispatch.</p>
                     </div>
                 </div>
             </div>
@@ -229,14 +204,14 @@
     <!-- Team Section -->
     <section class="py-5 bg-light reveal section section--alt">
         <div class="container">
-            <h2 class="text-center mb-5" data-i18n="about.our_team">Our Leadership Team</h2>
+            <h2 class="text-center mb-5">Our Leadership Team</h2>
             <div class="row">
                 <div class="col-md-4 text-center mb-4">
                     <div class="team-">
                         <img src="images/gm-photo.jpg" alt="CEO - COTM" class="img-fluid  mb-3 team-photo" width="608" height="1080" loading="lazy" decoding="async">
-                        <h5 data-i18n="about.gm_name">Mr. Senay Debrom</h5>
-                        <p class="text-muted" data-i18n="about.gm_title">CEO</p>
-                        <p data-i18n="about.gm_bio">The COTM CEO leads the company with responsibility for sales, supply and customer support.</p>
+                        <h5>Mr. Senay Debrom</h5>
+                        <p class="text-muted">CEO</p>
+                        <p>The COTM CEO leads the company with responsibility for sales, supply and customer support.</p>
                     </div>
                 </div>
                 <div class="col-md-4 text-center mb-4">
@@ -244,9 +219,9 @@
                         <div class="team-placeholder  mb-3">
                             <i class="fas fa-user-tie fa-5x text-secondary"></i>
                         </div>
-                        <h5 data-i18n="about.sales_director">Sales Director</h5>
-                        <p class="text-muted" data-i18n="about.sales_team">Sales & Marketing</p>
-                        <p data-i18n="about.sales_bio">Oversees our sales operations and customer relationships across Ethiopia.</p>
+                        <h5>Sales Director</h5>
+                        <p class="text-muted">Sales & Marketing</p>
+                        <p>Oversees our sales operations and customer relationships across Ethiopia.</p>
                     </div>
                 </div>
                 <div class="col-md-4 text-center mb-4">
@@ -254,9 +229,9 @@
                         <div class="team-placeholder  mb-3">
                             <i class="fas fa-hard-hat fa-5x text-secondary"></i>
                         </div>
-                        <h5 data-i18n="about.operations_manager">Operations Manager</h5>
-                        <p class="text-muted" data-i18n="about.operations_team">Warehouse & Logistics</p>
-                        <p data-i18n="about.operations_bio">Manages our warehouse operations and ensures efficient logistics and delivery.</p>
+                        <h5>Operations Manager</h5>
+                        <p class="text-muted">Warehouse & Logistics</p>
+                        <p>Manages our warehouse operations and ensures efficient logistics and delivery.</p>
                     </div>
                 </div>
             </div>
@@ -266,34 +241,34 @@
     <!-- Certifications -->
     <section class="py-5 reveal section">
         <div class="container">
-            <h2 class="text-center mb-5" data-i18n="about.certifications">Certifications & Partnerships</h2>
+            <h2 class="text-center mb-5">Certifications & Partnerships</h2>
             <div class="row align-items-center">
                 <div class="col-md-3 text-center mb-4">
                     <div class="certification-item">
                         <i class="fas fa-award fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.esa_certified">Standards review</h5>
-                        <p data-i18n="about.esa_text">Request the applicable standard and material document for each order.</p>
+                        <h5>Standards review</h5>
+                        <p>Request the applicable standard and material document for each order.</p>
                     </div>
                 </div>
                 <div class="col-md-3 text-center mb-4">
                     <div class="certification-item">
                         <i class="fas fa-industry fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.local_manufacturers">Local Manufacturers</h5>
-                        <p data-i18n="about.local_text">Confirmed relationships with named Ethiopian manufacturers</p>
+                        <h5>Local Manufacturers</h5>
+                        <p>Confirmed relationships with named Ethiopian manufacturers</p>
                     </div>
                 </div>
                 <div class="col-md-3 text-center mb-4">
                     <div class="certification-item">
                         <i class="fas fa-globe fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.international_suppliers">International Suppliers</h5>
-                        <p data-i18n="about.international_text">Direct imports from named international suppliers</p>
+                        <h5>International Suppliers</h5>
+                        <p>Direct imports from named international suppliers</p>
                     </div>
                 </div>
                 <div class="col-md-3 text-center mb-4">
                     <div class="certification-item">
                         <i class="fas fa-shield-alt fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.quality_assurance">Document review</h5>
-                        <p data-i18n="about.quality_assurance_text">Material review and document checks for applicable products</p>
+                        <h5>Document review</h5>
+                        <p>Material review and document checks for applicable products</p>
                     </div>
                 </div>
             </div>
@@ -313,40 +288,51 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-4">
-                    <img src="icon.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
-                    <p data-i18n="footer.tagline">COTM steel and metal supply for construction across Ethiopia.</p>
+                    <img src="images/COTM_Icon_Transparent.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
+                    <p>COTM steel and metal supply for construction across Ethiopia.</p>
                     <div class="social-links">
                     </div>
                 </div>
                 <!-- In the footer, add this section or modify existing one: -->
                 <div class="col-md-3">
-                  <h5 data-i18n="footer.legal">Legal</h5>
+                  <h5>Legal</h5>
                   <ul class="list-unstyled">
-                      <li><a href="privacy-policy.html" class="text-light" data-i18n="footer.privacy">Privacy Policy</a></li>
-                    <li><a href="terms-conditions.html" class="text-light" data-i18n="footer.terms">Terms & Conditions</a></li>
+                      <li><a href="privacy-policy.html" class="text-light">Privacy Policy</a></li>
+                    <li><a href="terms-conditions.html" class="text-light">Terms & Conditions</a></li>
                   </ul>
                 </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="footer.quick_links">Quick Links</h5>
+                    <h5>Quick Links</h5>
                     <ul class="list-unstyled">
-                        <li><a href="index.html" class="text-light"><span data-i18n="nav.home">Home</span></a></li>
-                        <li><a href="products/steel.html" class="text-light"><span data-i18n="nav.steel">Steel Products</span></a></li>
-                        <li><a href="gallery.html" class="text-light" data-i18n="gallery.title">Product Gallery</a></li>
+                        <li><a href="index.html" class="text-light"><span>Home</span></a></li>
+                        <li><a href="products/steel.html" class="text-light"><span>Steel Products</span></a></li>
+                        <li><a href="gallery.html" class="text-light">Product Gallery</a></li>
                     </ul>
                 </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="nav.contact">Contact Us</h5>
+                    <h5>Contact Us</h5>
                     <p>Addis Ababa, Ethiopia<br>
                     Phone: +251 911 232 673<br>
                     Email: elnaconstructionmaterialsplc@gmail.com</p>
-                    <p class="mb-0" data-i18n="footer.rights">© 2026 COTM. All rights reserved.</p>
+                    <p class="mb-0">© 2026 COTM. All rights reserved.</p>
                 </div>
             </div>
         </div>
-    </footer>
+
+        <div class="container footer-products">
+            <h5>Products</h5>
+            <ul class="list-inline">
+                <li class="list-inline-item"><a href="/products.html#rhs">Hollow Sections</a></li>
+                <li class="list-inline-item"><a href="/products.html#beams">Beams &amp; Structural</a></li>
+                <li class="list-inline-item"><a href="/products.html#solid">Solid Steel &amp; Rebar</a></li>
+                <li class="list-inline-item"><a href="/products.html#sheets">Metal Sheets</a></li>
+                <li class="list-inline-item"><a href="/products.html#ceramic">Ceramic Tiles</a></li>
+                <li class="list-inline-item"><a href="/products.html#sanitary">Sanitary Products</a></li>
+            </ul>
+        </div>
+</footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" defer></script>
-        <script src="js/i18n.js" defer></script>
 
     <script defer src="js/main.js"></script>
 </body>

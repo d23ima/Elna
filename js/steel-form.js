@@ -22,9 +22,7 @@ function validateSteelForm(form) {
     phone.classList.toggle('is-invalid', !phoneIsValid);
 
     if (!formIsValid || !emailIsValid || !phoneIsValid) {
-        showSteelFormAlert(form, window.i18n
-            ? window.i18n.t('steel.form.alert')
-            : 'Enter a valid email and Ethiopian phone number, for example 0911 234 567.');
+        showSteelFormAlert(form, 'Enter a valid email and Ethiopian phone number, for example 0911 234 567.');
         const firstInvalid = form.querySelector(':invalid') ||
             (!emailIsValid ? email : phone);
         firstInvalid.focus();
@@ -85,36 +83,6 @@ document.addEventListener('DOMContentLoaded', function () {
             { label: 'Product Specification', name: 'other_spec', type: 'textarea', required: true, rows: 3, placeholder: 'Describe the steel product you need, including dimensions and quantity' }
         ]
     };
-    const labelKeys = {
-        grade: 'steel.form.grade',
-        diameter: 'steel.form.diameter',
-        length: 'steel.form.length',
-        cut_and_bend: 'steel.form.cut_and_bend',
-        rhs_size: 'steel.form.rhs_size',
-        wall_thickness: 'steel.form.wall_thickness',
-        ibeam_designation: 'steel.form.designation',
-        tbeam_designation: 'steel.form.designation',
-        drawing_required: 'steel.form.drawing_required',
-        sheet_type: 'steel.form.sheet_type',
-        sheet_thickness: 'steel.form.thickness',
-        sheet_size: 'steel.form.sheet_size',
-        sheet_grade: 'steel.form.sheet_grade',
-        section_type: 'steel.form.section_type',
-        section_size: 'steel.form.section_size',
-        plate_product: 'steel.form.plate_product',
-        plate_thickness: 'steel.form.plate_thickness',
-        plate_dimension: 'steel.form.plate_dimension',
-        other_spec: 'steel.form.other_spec'
-    };
-    const placeholderKeys = {
-        sheet_thickness: 'steel.form.placeholder_sheet_thickness',
-        sheet_grade: 'steel.form.placeholder_sheet_grade',
-        section_size: 'steel.form.placeholder_section_size',
-        plate_thickness: 'steel.form.placeholder_plate_thickness',
-        plate_dimension: 'steel.form.placeholder_plate_dimension',
-        other_spec: 'steel.form.placeholder_other_spec'
-    };
-
     function renderFields() {
         details.replaceChildren();
         const definitions = fields[category.value] || [];
@@ -141,7 +109,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 label.className = 'form-check-label';
                 label.htmlFor = input.id;
                 label.textContent = definition.label;
-                label.dataset.i18n = labelKeys[definition.name];
                 wrapper.append(input, label);
                 column.append(wrapper);
             } else {
@@ -161,7 +128,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 input.className = definition.type === 'select' ? 'form-select' : 'form-control';
                 if (definition.placeholder) {
                     input.placeholder = definition.placeholder;
-                    input.dataset.i18nPlaceholder = placeholderKeys[definition.name];
                 }
                 if (definition.rows) input.rows = definition.rows;
 
@@ -169,16 +135,11 @@ document.addEventListener('DOMContentLoaded', function () {
                     const placeholder = document.createElement('option');
                     placeholder.value = '';
                     placeholder.textContent = 'Select';
-                    placeholder.dataset.i18n = 'steel.form.select';
                     input.append(placeholder);
                     definition.options.forEach(function (optionText) {
                         const option = document.createElement('option');
                         option.value = optionText;
                         option.textContent = optionText;
-                        if (optionText === 'Other') option.dataset.i18n = 'common.other';
-                        if (optionText === 'Other (specify in message)') {
-                            option.dataset.i18n = 'steel.form.other_specify';
-                        }
                         input.append(option);
                     });
                 }
@@ -187,17 +148,12 @@ document.addEventListener('DOMContentLoaded', function () {
                 label.className = 'form-label';
                 label.htmlFor = id;
                 label.textContent = definition.label + (definition.required ? ' *' : '');
-                label.dataset.i18n = labelKeys[definition.name] +
-                    (definition.required ? '_required' : '');
                 column.append(label, input);
             }
             row.append(column);
         });
         details.append(row);
 
-        if (window.i18n && window.i18n.isReady) {
-            window.i18n.apply();
-        }
     }
 
     category.addEventListener('change', renderFields);
@@ -209,14 +165,11 @@ document.addEventListener('DOMContentLoaded', function () {
         if (typeof window.validateUploadedFileSizes === 'function' &&
             !window.validateUploadedFileSizes(form)) return;
 
+        const warning = 'If submission fails, email your request with attachments to elnaconstructionmaterialsplc@gmail.com';
         if (typeof window.showToast === 'function') {
-            window.showToast(window.i18n
-                ? window.i18n.t('steel.form.submit_warning')
-                : 'If submission fails, email your request with attachments to elnaconstructionmaterialsplc@gmail.com', 'warning');
+            window.showToast(warning, 'warning');
         } else if (typeof window.cotmShowToast === 'function') {
-            window.cotmShowToast(window.i18n
-                ? window.i18n.t('steel.form.submit_warning')
-                : 'If submission fails, email your request with attachments to elnaconstructionmaterialsplc@gmail.com', 'warning');
+            window.cotmShowToast(warning, 'warning');
         }
         form.submit();
     });

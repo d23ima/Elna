@@ -6,13 +6,11 @@
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/COTM_Favicon.png">
+    <link rel="apple-touch-icon" href="/images/COTM_Favicon.png">
+    <meta name="msapplication-TileImage" content="/images/COTM_Favicon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <!-- Favicon — COTM -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.png">
-    <meta name="msapplication-TileImage" content="/images/favicon.png">
     <meta name="theme-color" content="#0B0E13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,8 +22,6 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
-
-    <link rel="stylesheet" href="css/i18n.css">
         <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-379507869"></script>
 <script>
@@ -33,19 +29,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-379507869');
-
-  // Track Ethiopian language selection
-  document.addEventListener('languageChanged', function(e) {
-    gtag('event', 'language_change', {
-      'language': e.detail.language
-    });
-  });
 </script>
-    <link rel="alternate" hreflang="en" href="https://www.cotm-web.vercel.app/contact.html">
-    <link rel="alternate" hreflang="am" href="https://www.cotm-web.vercel.app/contact.html?lang=am">
-    <link rel="alternate" hreflang="om" href="https://www.cotm-web.vercel.app/contact.html?lang=om">
-    <link rel="alternate" hreflang="ti" href="https://www.cotm-web.vercel.app/contact.html?lang=ti">
-    <link rel="alternate" hreflang="x-default" href="https://www.cotm-web.vercel.app/contact.html">
     <link rel="preload" as="image" href="images/contact-hero.jpg" fetchpriority="high">
 
     <link rel="canonical" href="https://www.cotm-web.vercel.app/contact.html">
@@ -118,34 +102,23 @@
     <a href="#main" class="skip-link">Skip to main content</a>
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="index.html">COTM</a>
+            <a class="navbar-brand" href="index.html"><img src="images/COTM_Logo_Web.webp" alt="COTM" width="56" height="56" decoding="async"></a>
             <button class="navbar-toggler" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html"><span data-i18n="nav.home">Home</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html"><span>Home</span></a></li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span data-i18n="nav.products">Products</span></a>
+                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown"><span>Products</span></a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="products/steel.html"><span data-i18n="nav.steel">Steel Products</span></a></li>
-                            <li><a class="dropdown-item" href="products/distributor.html"><span data-i18n="nav.distributor">Become a Distributor</span></a></li>
+                            <li><a class="dropdown-item" href="/products.html">Full Product Catalog</a></li>
+                            <li><a class="dropdown-item" href="products/steel.html"><span>Steel Products</span></a></li>
+                            <li><a class="dropdown-item" href="products/distributor.html"><span>Become a Distributor</span></a></li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a class="nav-link active" href="gallery.html"><span data-i18n="nav.gallery">Gallery</span></a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html"><span data-i18n="nav.contact">Contact Us</span></a></li>
-                                    <li class="nav-item dropdown language-switcher">
-                        <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Change language" data-i18n-aria-label="nav.change_language">
-                            <i class="fas fa-globe" aria-hidden="true"></i>
-                            <span class="current-lang">English</span>
-                        </button>
-                        <div class="lang-dropdown">
-                            <button class="lang-option" type="button" data-lang="en">English</button>
-                            <button class="lang-option" type="button" data-lang="am">አማርኛ</button>
-                            <button class="lang-option" type="button" data-lang="om">Afaan Oromoo</button>
-                            <button class="lang-option" type="button" data-lang="ti">ትግርኛ</button>
-                        </div>
-                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html"><span>Gallery</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><span>Contact Us</span></a></li>
 </ul>
             </div>
         </div>
@@ -156,8 +129,8 @@
     <section class="hero" style="--hero-bg: url('/images/contact-hero.jpg');">
         <div class="container hero-inner">
             <p class="hero-eyebrow">COTM · Addis Ababa</p>
-            <h1 class="hero-title" data-i18n="nav.contact">Get a price and delivery answer</h1>
-            <p class="lead hero-sub" data-i18n="contact.intro">Tell COTM the product, size and quantity you need</p>
+            <h1 class="hero-title">Get a price and delivery answer</h1>
+            <p class="lead hero-sub">Tell COTM the product, size and quantity you need</p>
             <div class="hero-cta">
                 <a class="btn btn-primary btn-lg" href="#contactForm">Request a quote — reply in 24 h</a>
                 <a class="btn btn-outline-light btn-lg" href="products/steel.html">View Steel Products</a>
@@ -174,7 +147,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6">
-                    <h3 class="mb-4" data-i18n="contact.information">Contact Information</h3>
+                    <h3 class="mb-4">Contact Information</h3>
                     <div class="contact-info">
                         <p><i class="fas fa-map-marker-alt text-primary me-2"></i>
                             <strong>Head Office:</strong><br>
@@ -207,7 +180,7 @@
                     </div>
 
                     <div class="mt-4">
-                        <h5 data-i18n="contact.follow_us">Follow Us</h5>
+                        <h5>Follow Us</h5>
                         <div class="social-links">
                         </div>
                     </div>
@@ -215,37 +188,37 @@
 
                 <div class="col-md-6">
                     <div class="contact-form">
-                        <h3 class="mb-4" data-i18n="contact.send_message">Send your quote details</h3>
+                        <h3 class="mb-4">Send your quote details</h3>
                         <form id="contactForm" action="https://formspree.io/f/xykkyldr" method="POST">
                             <p class="microcopy mb-3">Include the product, grade or diameter, quantity and delivery area. COTM aims to reply within 24 business hours. We use this information to answer your request.</p>
                             <div class="mb-3">
-                                <label class="form-label" data-i18n="contact.full_name" for="field-name">Full Name *</label>
+                                <label class="form-label" for="field-name">Full Name *</label>
                                 <input type="text" class="form-control" name="name" required id="field-name">
                             </div>
                             <div class="mb-3">
-                                <label class="form-label" data-i18n="steel.email" for="field-email">Email *</label><small class="d-block text-muted">For the quote and a reply copy.</small>
+                                <label class="form-label" for="field-email">Email *</label><small class="d-block text-muted">For the quote and a reply copy.</small>
                                 <input type="email" class="form-control" name="email" required id="field-email">
                             </div>
                             <div class="mb-3">
-                                <label class="form-label" data-i18n="contact.phone" for="field-phone">Phone Number</label><small class="d-block text-muted">Ethiopian number, for example 0911 234 567.</small>
+                                <label class="form-label" for="field-phone">Phone Number</label><small class="d-block text-muted">Ethiopian number, for example 0911 234 567.</small>
                                 <input type="tel" class="form-control" name="phone" id="field-phone">
                             </div>
                             <div class="mb-3">
-                                <label class="form-label" data-i18n="contact.subject" for="field-subject">Subject *</label>
+                                <label class="form-label" for="field-subject">Subject *</label>
                                 <select class="form-select" name="subject" required id="field-subject">
-                                    <option value="" data-i18n="contact.select_subject">Select Subject</option>
-                                    <option value="quote" data-i18n="contact.request_quote">Request Quote</option>
-                                    <option value="product" data-i18n="contact.product_inquiry">Product Inquiry</option>
-                                    <option value="delivery" data-i18n="contact.delivery_question">Delivery Question</option>
-                                    <option value="technical" data-i18n="contact.technical_support">Technical Support</option>
-                                    <option value="other" data-i18n="common.other">Other</option>
+                                    <option value="">Select Subject</option>
+                                    <option value="quote">Request Quote</option>
+                                    <option value="product">Product Inquiry</option>
+                                    <option value="delivery">Delivery Question</option>
+                                    <option value="technical">Technical Support</option>
+                                    <option value="other">Other</option>
                                 </select>
                             </div>
                             <div class="mb-3">
-                                <label class="form-label" data-i18n="contact.message" for="field-message">Message *</label>
+                                <label class="form-label" for="field-message">Message *</label>
                                 <textarea class="form-control" rows="5" name="message" required id="field-message"></textarea>
                             </div>
-                            <button type="submit" class="btn btn-primary btn-lg" data-i18n="contact.submit">Send quote — reply in 24 h</button>
+                            <button type="submit" class="btn btn-primary btn-lg">Send quote — reply in 24 h</button>
                         </form>
                     </div>
                 </div>
@@ -254,13 +227,13 @@
             <!-- Departments -->
             <div class="row mt-5">
                 <div class="col-12">
-                    <h3 class="text-center mb-4" data-i18n="contact.departments">Contact by Department</h3>
+                    <h3 class="text-center mb-4">Contact by Department</h3>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center h-100">
                         <div>
                             <i class="fas fa-hard-hat fa-2x text-primary mb-3"></i>
-                            <h5 data-i18n="contact.steel_department">Steel Department</h5>
+                            <h5>Steel Department</h5>
                             <p class="small">elnaconstructionmaterialsplc@gmail.com<br>+251 911 232 673</p>
                         </div>
                     </div>
@@ -269,7 +242,7 @@
                     <div class="text-center h-100">
                         <div>
                             <i class="fas fa-industry fa-2x text-primary mb-3"></i>
-                            <h5 data-i18n="contact.industrial_department">Industrial Supplies</h5>
+                            <h5>Industrial Supplies</h5>
                             <p class="small">elnaconstructionmaterialsplc@gmail.com<br>+251 911 234 567</p>
                         </div>
                     </div>
@@ -278,7 +251,7 @@
                     <div class="text-center h-100">
                         <div>
                             <i class="fas fa-truck fa-2x text-primary mb-3"></i>
-                            <h5 data-i18n="contact.logistics_department">Logistics & Delivery</h5>
+                            <h5>Logistics & Delivery</h5>
                             <p class="small">elnaconstructionmaterialsplc@gmail.com<br>+251 911 232 673</p>
                         </div>
                     </div>
@@ -292,7 +265,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6">
-                    <h3 class="mb-4" data-i18n="common.visit_location">Visit Our Location</h3>
+                    <h3 class="mb-4">Visit Our Location</h3>
                     <div class="contact-info">
                         <p><i class="fas fa-map-marker-alt text-primary me-2"></i> <strong>Head Office:</strong> Merkato | Uganda Street , Addis Ababa, Ethiopia</p>
                         <p><i class="fas fa-phone text-primary me-2"></i> <strong>Phone:</strong> +251 911 232673/ +251 111 234 567</p>
@@ -331,40 +304,51 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-4">
-                    <img src="icon.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
-                    <p data-i18n="footer.tagline">COTM steel and metal supply for construction across Ethiopia.</p>
+                    <img src="images/COTM_Icon_Transparent.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
+                    <p>COTM steel and metal supply for construction across Ethiopia.</p>
                     <div class="social-links">
                         <a href="https://wa.me/251911232673" class="btn btn-outline-success me-2" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
                     </div>
                 </div>
                 <!-- In the footer, add this section or modify existing one: -->
                 <div class="col-md-3">
-                  <h5 data-i18n="footer.legal">Legal</h5>
+                  <h5>Legal</h5>
                   <ul class="list-unstyled">
-                      <li><a href="privacy-policy.html" class="text-light" data-i18n="footer.privacy">Privacy Policy</a></li>
-                    <li><a href="terms-conditions.html" class="text-light" data-i18n="footer.terms">Terms & Conditions</a></li>
+                      <li><a href="privacy-policy.html" class="text-light">Privacy Policy</a></li>
+                    <li><a href="terms-conditions.html" class="text-light">Terms & Conditions</a></li>
                   </ul>
                 </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="footer.quick_links">Quick Links</h5>
+                    <h5>Quick Links</h5>
                     <ul class="list-unstyled">
-                        <li><a href="index.html" class="text-light"><span data-i18n="nav.home">Home</span></a></li>
-                        <li><a href="products/steel.html" class="text-light"><span data-i18n="nav.steel">Steel Products</span></a></li>
-                        <li><a href="gallery.html" class="text-light" data-i18n="gallery.title">Product Gallery</a></li>
+                        <li><a href="index.html" class="text-light"><span>Home</span></a></li>
+                        <li><a href="products/steel.html" class="text-light"><span>Steel Products</span></a></li>
+                        <li><a href="gallery.html" class="text-light">Product Gallery</a></li>
                     </ul>
                 </div>
                 <div class="col-md-4">
-                    <h5 data-i18n="nav.contact">Contact Us</h5>
+                    <h5>Contact Us</h5>
                     <p>Addis Ababa, Ethiopia<br>
                     Phone: +251 911 232 673<br>
                     Email: elnaconstructionmaterialsplc@gmail.com</p>
-                    <p class="mb-0" data-i18n="footer.rights">© 2026 COTM. All rights reserved.</p>
+                    <p class="mb-0">© 2026 COTM. All rights reserved.</p>
                 </div>
             </div>
         </div>
-    </footer>
+
+        <div class="container footer-products">
+            <h5>Products</h5>
+            <ul class="list-inline">
+                <li class="list-inline-item"><a href="/products.html#rhs">Hollow Sections</a></li>
+                <li class="list-inline-item"><a href="/products.html#beams">Beams &amp; Structural</a></li>
+                <li class="list-inline-item"><a href="/products.html#solid">Solid Steel &amp; Rebar</a></li>
+                <li class="list-inline-item"><a href="/products.html#sheets">Metal Sheets</a></li>
+                <li class="list-inline-item"><a href="/products.html#ceramic">Ceramic Tiles</a></li>
+                <li class="list-inline-item"><a href="/products.html#sanitary">Sanitary Products</a></li>
+            </ul>
+        </div>
+</footer>
     <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/i18n.js" defer></script>
     <script defer src="js/main.js"></script>
 </body>
 </html>
