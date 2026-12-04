@@ -17,5 +17,4 @@
     .quick-quote-form .input-group { flex-direction: column; }
     .quick-quote-form input,
     .quick-quote-form button { width: 100%; margin-bottom: 10px; }
-    .chatbot-container { width: min(340px, calc(100vw - 24px)); right: -30px; }
 }
