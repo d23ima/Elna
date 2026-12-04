@@ -1,0 +1,53 @@
+.language-switcher {
+    position: relative;
+}
+
+.lang-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .4);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: .85rem;
+    cursor: pointer;
+}
+
+.lang-dropdown {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+    min-width: 170px;
+    padding: 6px 0;
+    display: none;
+    z-index: 1050;
+}
+
+.lang-dropdown.show {
+    display: block;
+}
+
+.lang-option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 9px 16px;
+    color: #333;
+    cursor: pointer;
+    font-size: .9rem;
+}
+
+.lang-option:hover,
+.lang-option.active {
+    background: #f2f5fa;
+    color: #1a4b8c;
+}
+
+html[lang="am"] body,
+html[lang="ti"] body {
+    font-family: 'Noto Sans Ethiopic', 'Montserrat', sans-serif;
+}

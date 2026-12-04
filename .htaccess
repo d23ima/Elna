@@ -5,8 +5,10 @@ RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
 
 # Remove www
-RewriteCond %{HTTP_HOST} ^www\.elnaconstruction\.et [NC]
-RewriteRule ^(.*)$ https://elnaconstruction.et/$1 [L,R=301]
+# TODO(COTM): supply real value and replace placeholder
+RewriteCond %{HTTP_HOST} ^www\.[COTM_DOMAIN] [NC]
+# TODO(COTM): supply real value and replace placeholder
+RewriteRule ^(.*)$ https://[COTM_DOMAIN]/$1 [L,R=301]
 
 # Security Headers
 Header set X-Frame-Options "SAMEORIGIN"

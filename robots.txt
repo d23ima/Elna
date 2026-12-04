@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
+Disallow: /thank-you.html
+Disallow: /404.html
+Disallow: /products/distributor.html?*
 
-Sitemap: https://elnaconstruction.et/sitemap.xml
+Sitemap: https://[COTM_DOMAIN]/sitemap.xml
