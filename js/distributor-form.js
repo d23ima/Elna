@@ -24,7 +24,7 @@ function validateDistributorForm(form) {
     if (!formIsValid || !emailIsValid || !phoneIsValid) {
         showDistributorFormAlert(form, window.i18n
             ? window.i18n.t('distributor.form.alert')
-            : 'Please check the required fields, email address, and phone number.');
+            : 'Enter a valid email and Ethiopian phone number, for example 0911 234 567.');
         const firstInvalid = form.querySelector(':invalid') ||
             (!emailIsValid ? email : phone);
         firstInvalid.focus();

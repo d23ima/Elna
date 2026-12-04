@@ -4,6 +4,9 @@
   <url><loc>https://[COTM_DOMAIN]/products/steel.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
   <url><loc>https://[COTM_DOMAIN]/gallery.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://[COTM_DOMAIN]/faq.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://[COTM_DOMAIN]/projects.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://[COTM_DOMAIN]/resources.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://[COTM_DOMAIN]/delivery.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://[COTM_DOMAIN]/glossary.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://[COTM_DOMAIN]/about.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://[COTM_DOMAIN]/contact.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

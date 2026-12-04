@@ -9,6 +9,14 @@ function initializeGallery() {
     const filterValues = new Set(buttons.map((button) => button.dataset.filter));
     const hideTimers = new Map();
     let activeFilter = 'all';
+    let emptyState = grid.querySelector('.gallery-empty');
+    if (!emptyState) {
+        emptyState = document.createElement('div');
+        emptyState.className = 'gallery-empty';
+        emptyState.hidden = true;
+        emptyState.innerHTML = '<div><p>No photos in this category yet.</p><p>Request the current catalog to check available stock and recent deliveries.</p><a class="btn btn-accent" href="/contact.html">Request the catalog — reply in 24 h</a></div>';
+        grid.append(emptyState);
+    }
     const lightbox = document.createElement('div');
     lightbox.className = 'lightbox';
     lightbox.setAttribute('role', 'dialog');
@@ -99,6 +107,8 @@ function initializeGallery() {
                 }, 150));
             }
         });
+        const visibleItems = items.filter((item) => !item.hidden);
+        emptyState.hidden = visibleItems.length > 0;
         if (options.updateHash && window.location.hash !== `#${filter}`) {
             window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#${filter}`);
         }
@@ -172,6 +182,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initializeStatCounters();
     initializeMobileNavigation();
     initializeBuyingGuides();
+    initializeFooterSupplyLinks();
     
     // Initialize carousel
     const productSlider = document.getElementById('productSlider');
@@ -280,6 +291,8 @@ document.addEventListener('DOMContentLoaded', function() {
     function showToast(message, type = 'info') {
         const toast = document.createElement('div');
         toast.className = `toast-message toast-${type}`;
+        toast.setAttribute('role', type === 'error' ? 'alert' : 'status');
+        toast.setAttribute('aria-live', type === 'error' ? 'assertive' : 'polite');
         toast.innerHTML = `
             <div class="toast-content">
                 <i class="fas ${type === 'error' ? 'fa-exclamation-circle' : 'fa-check-circle'}"></i>
@@ -315,6 +328,18 @@ document.addEventListener('DOMContentLoaded', function() {
         window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank');
     };
 });
+
+function initializeFooterSupplyLinks() {
+    document.querySelectorAll('body > footer, footer.bg-dark').forEach((footer) => {
+        if (footer.querySelector('.footer-supply-line')) return;
+        const container = footer.querySelector('.container');
+        if (!container) return;
+        const line = document.createElement('p');
+        line.className = 'footer-supply-line mt-4 mb-0';
+        line.innerHTML = '<strong>COTM supplies:</strong> <a href="/products/steel.html#rebar-guide">Rebar</a> · <a href="/products/steel.html#rhs-guide">RHS</a> · <a href="/products/steel.html#i-beam-guide">I-Beams</a> · <a href="/products/steel.html#t-beam-guide">T-Beams</a> · <a href="/products/steel.html#sections-guide">Steel sections</a> · <a href="/products/steel.html#sheets-guide">Metal sheets</a>';
+        container.append(line);
+    });
+}
 
 function initializeBuyingGuides() {
     const guides = document.querySelectorAll('details.buying-guide');

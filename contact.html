@@ -7,7 +7,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
+            <!-- Favicon — COTM -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.png">
+    <meta name="msapplication-TileImage" content="/images/favicon.png">
+    <meta name="theme-color" content="#0B0E13">
+<link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
@@ -16,8 +23,6 @@
     <title>Contact COTM — Steel Supplier Addis Ababa</title>
     <!-- TODO(COTM): supply real value and replace placeholder -->
     <!-- TODO(COTM): supply real value and replace placeholder -->
-    <!-- TODO(COTM): replace favicon with cotm-favicon.png -->
-    <link rel="icon" type="image/png" href="images/favicon.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
@@ -154,16 +159,16 @@
     <section class="hero" style="--hero-bg: url('images/contact-hero.jpg');">
         <div class="container hero-inner">
             <p class="hero-eyebrow">COTM · Addis Ababa</p>
-            <h1 class="hero-title" data-i18n="nav.contact">Contact Us</h1>
-            <p class="lead hero-sub" data-i18n="contact.intro">Get in touch with our sales team</p>
+            <h1 class="hero-title" data-i18n="nav.contact">Get a price and delivery answer</h1>
+            <p class="lead hero-sub" data-i18n="contact.intro">Tell COTM the product, size and quantity you need</p>
             <div class="hero-cta">
-                <a class="btn btn-primary btn-lg" href="#contactForm">Send a Message</a>
+                <a class="btn btn-primary btn-lg" href="#contactForm">Request a quote — reply in 24 h</a>
                 <a class="btn btn-outline-light btn-lg" href="products/steel.html">View Steel Products</a>
             </div>
             <ul class="hero-trust" aria-label="COTM service highlights">
-                <li><i class="fas fa-certificate" aria-hidden="true"></i> ESA-certified</li>
-                <li><i class="fas fa-truck-fast" aria-hidden="true"></i> Delivery across Ethiopia</li>
-                <li><i class="fas fa-shield-halved" aria-hidden="true"></i> 10+ years in steel</li>
+                <li><i class="fas fa-certificate" aria-hidden="true"></i> Material documents on request</li>
+                <li><i class="fas fa-truck-fast" aria-hidden="true"></i> Delivery by zone</li>
+                <li><i class="fas fa-shield-halved" aria-hidden="true"></i> <!-- TODO(COTM): confirm company history -->Company history</li>
             </ul>
         </div>
     </section>
@@ -217,18 +222,19 @@
 
                 <div class="col-md-6">
                     <div class="contact-form">
-                        <h3 class="mb-4" data-i18n="contact.send_message">Send Us a Message</h3>
+                        <h3 class="mb-4" data-i18n="contact.send_message">Send your quote details</h3>
                         <form id="contactForm" action="https://formspree.io/f/xykkyldr" method="POST">
+                            <p class="microcopy mb-3">Include the product, grade or diameter, quantity and delivery area. COTM aims to reply within 24 business hours. We use this information to answer your request.</p>
                             <div class="mb-3">
                                 <label class="form-label" data-i18n="contact.full_name" for="field-name">Full Name *</label>
                                 <input type="text" class="form-control" name="name" required id="field-name">
                             </div>
                             <div class="mb-3">
-                                <label class="form-label" data-i18n="steel.email" for="field-email">Email *</label>
+                                <label class="form-label" data-i18n="steel.email" for="field-email">Email *</label><small class="d-block text-muted">For the quote and a reply copy.</small>
                                 <input type="email" class="form-control" name="email" required id="field-email">
                             </div>
                             <div class="mb-3">
-                                <label class="form-label" data-i18n="contact.phone" for="field-phone">Phone Number</label>
+                                <label class="form-label" data-i18n="contact.phone" for="field-phone">Phone Number</label><small class="d-block text-muted">Ethiopian number, for example 0911 234 567.</small>
                                 <input type="tel" class="form-control" name="phone" id="field-phone">
                             </div>
                             <div class="mb-3">
@@ -246,7 +252,7 @@
                                 <label class="form-label" data-i18n="contact.message" for="field-message">Message *</label>
                                 <textarea class="form-control" rows="5" name="message" required id="field-message"></textarea>
                             </div>
-                            <button type="submit" class="btn btn-primary btn-lg" data-i18n="contact.submit">Send Message</button>
+                            <button type="submit" class="btn btn-primary btn-lg" data-i18n="contact.submit">Send quote — reply in 24 h</button>
                         </form>
                     </div>
                 </div>
@@ -335,7 +341,7 @@
             <div class="row">
                 <div class="col-md-4">
                     <img src="icon.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
-                    <p data-i18n="footer.tagline">Your trusted partner for quality construction materials in Ethiopia.</p>
+                    <p data-i18n="footer.tagline">COTM steel and metal supply for construction across Ethiopia.</p>
                     <div class="social-links">
                         <a href="https://wa.me/251911232673" class="btn btn-outline-success me-2" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
                     </div>

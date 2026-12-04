@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', function() {
             return;
         }
 
-        addMessage(`Opening ${destination}...`);
+        addMessage(destination === "steel" ? "Opening the steel catalog. Send the section size or tap Request quote — reply in 24 h." : destination === "distributor" ? "Opening the distributor application. Prepare your business and service area details." : destination === "contact" ? "Opening contact. Include the product, grade and quantity in your message." : "Opening the product gallery. Use the filters to see steel, sheets or projects.");
         setTimeout(() => {
             window.location.href = path;
             if (chatbotContainer) {
@@ -73,6 +73,6 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     setTimeout(() => {
-        addMessage('Welcome to COTM! How can I help you today?');
+        addMessage('I can route you to the steel catalog, distributor application, contact form or gallery. Choose an option below.');
     }, 1000);
 });

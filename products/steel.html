@@ -7,7 +7,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
+            <!-- Favicon — COTM -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.png">
+    <meta name="msapplication-TileImage" content="/images/favicon.png">
+    <meta name="theme-color" content="#0B0E13">
+<link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
@@ -15,9 +22,6 @@
     <meta name="keywords" content="steel supplier Addis Ababa, RHS Ethiopia, I-beam Ethiopia, T-beam supplier, metal sheet Addis Ababa, rebar Ethiopia, construction steel, COTM">
     <meta name="author" content="COTM">
     <title>RHS, I-Beams, T-Beams & Rebar Supplier Ethiopia | COTM</title>
-
-    <!-- TODO(COTM): replace favicon with cotm-favicon.png -->
-    <link rel="icon" type="image/png" href="../images/favicon.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -219,16 +223,16 @@
     <section class="hero" style="--hero-bg: url('../images/products/steel-beams.jpg');">
         <div class="container hero-inner">
             <p class="hero-eyebrow">COTM · Addis Ababa</p>
-            <h1 class="hero-title" data-i18n="steel.title">COTM Steel Products</h1>
-            <p class="lead hero-sub" data-i18n="steel.intro">RHS, I-Beams, T-Beams, Metal Sheets &amp; Reinforcement for Ethiopia's construction industry</p>
+            <h1 class="hero-title" data-i18n="steel.title">Steel sections and rebar for your project specification</h1>
+            <p class="lead hero-sub" data-i18n="steel.intro">Choose the profile, grade and length; then request one firm quote for the full order.</p>
             <div class="hero-cta">
                 <a class="btn btn-primary btn-lg" href="#steelQuoteForm">Request a Steel Quote</a>
                 <a class="btn btn-outline-light btn-lg" href="../gallery.html">View Product Gallery</a>
             </div>
             <ul class="hero-trust" aria-label="COTM service highlights">
-                <li><i class="fas fa-certificate" aria-hidden="true"></i> ESA-certified</li>
-                <li><i class="fas fa-truck-fast" aria-hidden="true"></i> Delivery across Ethiopia</li>
-                <li><i class="fas fa-shield-halved" aria-hidden="true"></i> 10+ years in steel</li>
+                <li><i class="fas fa-certificate" aria-hidden="true"></i> Material documents on request</li>
+                <li><i class="fas fa-truck-fast" aria-hidden="true"></i> Delivery by zone</li>
+                <li><i class="fas fa-shield-halved" aria-hidden="true"></i> <!-- TODO(COTM): confirm company history -->Company history</li>
             </ul>
         </div>
     </section>
@@ -249,7 +253,8 @@
                 <p class="category-description" data-i18n="steel.rebar_description">High-yield strength rebar for concrete reinforcement in columns, beams, slabs, and foundations.</p>
 
                 <div class="table-responsive">
-                    <table class="table table-striped table-hover">
+                    <table class="table">
+                        <caption class="visually-hidden">Rebar diameters, weights, grades and standard lengths</caption>
                         <thead class="table-dark">
                             <tr>
                                 <th data-i18n="steel.bar_size">Bar Size</th>
@@ -261,7 +266,70 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
+<tr>
+                                <td>#12</td>
+                                <td>36 mm</td>
+                                <td>7.990</td>
+                                <td>Grade 500</td>
+                                <td>12m</td>
+                                <td>Major infrastructure projects</td>
+                            </tr><tr>
+                                <td>#11</td>
+                                <td>32 mm</td>
+                                <td>6.310</td>
+                                <td>Grade 500</td>
+                                <td>12m</td>
+                                <td>Specialized heavy construction</td>
+                            </tr><tr>
+                                <td>#10</td>
+                                <td>30 mm</td>
+                                <td>5.550</td>
+                                <td>Grade 500</td>
+                                <td>12m</td>
+                                <td>Dams, heavy industrial</td>
+                            </tr><tr>
+                                <td>#9</td>
+                                <td>25 mm</td>
+                                <td>3.850</td>
+                                <td>Grade 500</td>
+                                <td>12m</td>
+                                <td>Major civil projects</td>
+                            </tr><tr>
+                                <td>#8</td>
+                                <td>20 mm</td>
+                                <td>2.470</td>
+                                <td>Grade 500</td>
+                                <td>12m</td>
+                                <td>Bridges, heavy foundations</td>
+                            </tr><tr>
+                                <td>#7</td>
+                                <td>18 mm</td>
+                                <td>2.000</td>
+                                <td>Grade 500</td>
+                                <td>12m</td>
+                                <td>Industrial construction</td>
+                            </tr><tr>
+                                <td>#6</td>
+                                <td>16 mm</td>
+                                <td>1.580</td>
+                                <td>Grade 500</td>
+                                <td>12m</td>
+                                <td>Heavy beams, foundations</td>
+                            </tr><tr>
+                                <td>#5</td>
+                                <td>14 mm</td>
+                                <td>1.210</td>
+                                <td>Grade 500</td>
+                                <td>12m</td>
+                                <td>Medium beams, columns</td>
+                            </tr><tr>
+                                <td>#4</td>
+                                <td>12 mm</td>
+                                <td>0.888</td>
+                                <td>Grade 500</td>
+                                <td>12m</td>
+                                <td>Columns, beams, slabs</td>
+                            </tr><tr>
                                 <td>#3</td>
                                 <td>10 mm</td>
                                 <td>0.617</td>
@@ -269,85 +337,13 @@
                                 <td>12m</td>
                                 <td>Light slabs, residential walls</td>
                             </tr>
-                            <tr>
-                                <td>#4</td>
-                                <td>12 mm</td>
-                                <td>0.888</td>
-                                <td>Grade 500</td>
-                                <td>12m</td>
-                                <td>Columns, beams, slabs</td>
-                            </tr>
-                            <tr>
-                                <td>#5</td>
-                                <td>14 mm</td>
-                                <td>1.210</td>
-                                <td>Grade 500</td>
-                                <td>12m</td>
-                                <td>Medium beams, columns</td>
-                            </tr>
-                            <tr>
-                                <td>#6</td>
-                                <td>16 mm</td>
-                                <td>1.580</td>
-                                <td>Grade 500</td>
-                                <td>12m</td>
-                                <td>Heavy beams, foundations</td>
-                            </tr>
-                            <tr>
-                                <td>#7</td>
-                                <td>18 mm</td>
-                                <td>2.000</td>
-                                <td>Grade 500</td>
-                                <td>12m</td>
-                                <td>Industrial construction</td>
-                            </tr>
-                            <tr>
-                                <td>#8</td>
-                                <td>20 mm</td>
-                                <td>2.470</td>
-                                <td>Grade 500</td>
-                                <td>12m</td>
-                                <td>Bridges, heavy foundations</td>
-                            </tr>
-                            <tr>
-                                <td>#9</td>
-                                <td>25 mm</td>
-                                <td>3.850</td>
-                                <td>Grade 500</td>
-                                <td>12m</td>
-                                <td>Major civil projects</td>
-                            </tr>
-                            <tr>
-                                <td>#10</td>
-                                <td>30 mm</td>
-                                <td>5.550</td>
-                                <td>Grade 500</td>
-                                <td>12m</td>
-                                <td>Dams, heavy industrial</td>
-                            </tr>
-                            <tr>
-                                <td>#11</td>
-                                <td>32 mm</td>
-                                <td>6.310</td>
-                                <td>Grade 500</td>
-                                <td>12m</td>
-                                <td>Specialized heavy construction</td>
-                            </tr>
-                            <tr>
-                                <td>#12</td>
-                                <td>36 mm</td>
-                                <td>7.990</td>
-                                <td>Grade 500</td>
-                                <td>12m</td>
-                                <td>Major infrastructure projects</td>
-                            </tr>
-                        </tbody>
+</tbody>
                     </table>
                 </div>
                 <details class="buying-guide mt-3" open>
                     <summary>Rebar buying guide and common questions</summary>
                     <div class="pt-3">
-                        <h2 id="rebar-guide">Reinforcing Steel — Buying Guide</h2>
+                        <h2 id="rebar-guide">Reinforcing Steel — Buying Guide</h2><p class="buying-guide-short"><strong>In short:</strong> Use the grade and diameter on the approved bar schedule. Confirm the mill document and delivery date before labour is booked.</p>
                         <p>Start a rebar order with the structural drawings and bar bending schedule, not with a guessed diameter. Confirm bar diameter, grade, standard, quantity, straight length, required bends and delivery point. Grade 500 and Grade 400 refer to strength classes defined by the applicable product specification; the number commonly indicates the nominal yield-strength class in megapascals, but test requirements and ductility depend on the standard and grade suffix. An engineer should select the grade for the design and confirm the exact specification before purchase.</p>
                         <p>Epoxy-coated bar is a corrosion-protection option, not simply another strength grade. It may be specified for concrete exposed to a more aggressive environment, but coating condition, handling, approved repair materials and project inspection requirements all matter. Do not substitute coated for uncoated bar, or one grade for another, without written approval from the engineer. When drawings cite ES 649, BS 4449 or ASTM A615, compare the edition, grade designation and required test documents with the quotation. Standards with similar grade numbers are not automatically equivalent.</p>
                         <p>For a clear quote, provide the diameter-by-diameter tonnage or piece count, required grade, straight lengths, bending schedule and any cutting or bundling instructions. Cut-and-bend work depends on a complete, legible schedule, the available processing capacity and the delivery plan. Ask how bar marks will be grouped and labelled so site staff can identify each bundle. If drawings are revised, send the latest revision and identify it clearly; working from superseded schedules can create costly rework.</p>
@@ -356,7 +352,7 @@
                         <h4>What rebar grade should I use for a residential building in Addis?</h4>
                         <p>Use the grade and standard shown on the approved structural drawings. Ask the project engineer to resolve any conflict; do not select Grade 400 or 500 based only on building type.</p>
                         <h4>Can COTM deliver cut &amp; bent rebar to my site?</h4>
-                        <p>Cut-and-bend requests are subject to schedule review and service availability. Submit the current bar bending schedule and delivery location for confirmation.</p>
+                        <p>Cut-and-bend requests are subject to schedule review and service availability. Send the current bar bending schedule and delivery location for confirmation.</p>
                         <h4>What is the minimum rebar order?</h4>
                         <p>No minimum is published here. It can depend on size, grade, stock and processing, so request confirmation with the quantities in your inquiry.</p>
                     </div>
@@ -397,35 +393,20 @@
             <div class="product-category mb-5">
                 <h3 class="category-title" data-i18n="steel.rhs_heading"><i class="fas fa-vector-square text-primary me-2"></i> Rectangular Hollow Sections (RHS)</h3>
                 <div class="table-responsive">
-                    <table class="table table-striped table-hover">
+                    <table class="table">
+                        <caption class="visually-hidden">RHS sizes, wall thicknesses, weights and standard lengths</caption>
                         <thead class="table-dark">
                             <tr><th data-i18n="steel.size_mm">Size (mm)</th><th data-i18n="steel.wall_thickness">Wall Thickness (mm)</th><th data-i18n="steel.weight">Weight (kg/m)</th><th data-i18n="steel.standard_length">Standard Length</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>40x20</td><td>1.6 / 2.0 / 2.5</td><td>—</td><td>6m</td></tr>
-                            <tr><td>50x25</td><td>1.6 / 2.0 / 2.5 / 3.0</td><td>—</td><td>6m</td></tr>
-                            <tr><td>60x30</td><td>2.0 / 2.5 / 3.0 / 4.0</td><td>—</td><td>6m</td></tr>
-                            <tr><td>60x40</td><td>2.0 / 2.5 / 3.0 / 4.0</td><td>—</td><td>6m</td></tr>
-                            <tr><td>80x40</td><td>2.5 / 3.0 / 4.0 / 5.0</td><td>—</td><td>6m</td></tr>
-                            <tr><td>100x50</td><td>2.5 / 3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr>
-                            <tr><td>100x60</td><td>3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr>
-                            <tr><td>120x60</td><td>3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr>
-                            <tr><td>120x80</td><td>3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr>
-                            <tr><td>150x75</td><td>4.0 / 5.0 / 6.0 / 8.0</td><td>—</td><td>12m</td></tr>
-                            <tr><td>150x100</td><td>4.0 / 5.0 / 6.0 / 8.0</td><td>—</td><td>12m</td></tr>
-                            <tr><td>180x100</td><td>5.0 / 6.0 / 8.0</td><td>—</td><td>12m</td></tr>
-                            <tr><td>200x100</td><td>5.0 / 6.0 / 8.0 / 10.0</td><td>—</td><td>12m</td></tr>
-                            <tr><td>200x150</td><td>6.0 / 8.0 / 10.0</td><td>—</td><td>12m</td></tr>
-                            <tr><td>250x150</td><td>6.0 / 8.0 / 10.0 / 12.0</td><td>—</td><td>12m</td></tr>
-                            <tr><td>300x200</td><td>8.0 / 10.0 / 12.0</td><td>—</td><td>12m</td></tr>
-                            <tr><td>400x200</td><td>10.0 / 12.0 / 12.5</td><td>—</td><td>12m</td></tr>
-                        </tbody>
+<tr><td>400x200</td><td>10.0 / 12.0 / 12.5</td><td>—</td><td>12m</td></tr><tr><td>300x200</td><td>8.0 / 10.0 / 12.0</td><td>—</td><td>12m</td></tr><tr><td>250x150</td><td>6.0 / 8.0 / 10.0 / 12.0</td><td>—</td><td>12m</td></tr><tr><td>200x150</td><td>6.0 / 8.0 / 10.0</td><td>—</td><td>12m</td></tr><tr><td>200x100</td><td>5.0 / 6.0 / 8.0 / 10.0</td><td>—</td><td>12m</td></tr><tr><td>180x100</td><td>5.0 / 6.0 / 8.0</td><td>—</td><td>12m</td></tr><tr><td>150x100</td><td>4.0 / 5.0 / 6.0 / 8.0</td><td>—</td><td>12m</td></tr><tr><td>150x75</td><td>4.0 / 5.0 / 6.0 / 8.0</td><td>—</td><td>12m</td></tr><tr><td>120x80</td><td>3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr><tr><td>120x60</td><td>3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr><tr><td>100x60</td><td>3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr><tr><td>100x50</td><td>2.5 / 3.0 / 4.0 / 5.0 / 6.0</td><td>—</td><td>6m, 12m</td></tr><tr><td>80x40</td><td>2.5 / 3.0 / 4.0 / 5.0</td><td>—</td><td>6m</td></tr><tr><td>60x40</td><td>2.0 / 2.5 / 3.0 / 4.0</td><td>—</td><td>6m</td></tr><tr><td>60x30</td><td>2.0 / 2.5 / 3.0 / 4.0</td><td>—</td><td>6m</td></tr><tr><td>50x25</td><td>1.6 / 2.0 / 2.5 / 3.0</td><td>—</td><td>6m</td></tr><tr><td>40x20</td><td>1.6 / 2.0 / 2.5</td><td>—</td><td>6m</td></tr>
+</tbody>
                     </table>
                 </div>
                 <details class="buying-guide mt-3" open>
                     <summary>RHS buying guide and common questions</summary>
                     <div class="pt-3">
-                        <h2 id="rhs-guide">RHS — Buying Guide</h2>
+                        <h2 id="rhs-guide">RHS — Buying Guide</h2><p class="buying-guide-short"><strong>In short:</strong> Match the outside size, wall thickness and grade to the engineer's section. Confirm stock and cut length before you place the order.</p>
                         <p>Rectangular hollow section (RHS), square hollow section (SHS) and circular hollow section (CHS) are closed structural profiles with different geometry. RHS has unequal outside dimensions, SHS has equal sides, and CHS has a round profile. Their shape affects connection detailing, appearance, torsional response and how members meet at corners; it does not by itself establish which section is stronger. Select the profile from the engineer’s design and provide outside width and depth, wall thickness, grade, length and quantity when requesting a quote.</p>
                         <p>Wall thickness must be chosen for the design rather than by appearance or a rule of thumb. It affects mass, local plate slenderness, connection capacity and fabrication details, while dimensional and thickness tolerances are controlled by the product specification. The catalog lists several thicknesses across different sizes, but those entries are not a live stock list. Ask for the actual available thickness, section mass, manufacturing standard and mill documentation for the batch. If a design calls for a particular minimum thickness, state whether that value is nominal and how the governing standard treats tolerance.</p>
                         <p>S355 and ASTM A500 describe different specification systems and should not be treated as direct equivalents. ASTM A500 covers structural tubing and includes grades with requirements defined in that specification; S355 is a structural steel grade family under European standards. A valid comparison requires the applicable standard edition, product form, yield and tensile properties, ductility, weldability and design code. Put the required standard and grade on the purchase order, then check the supplier’s certificate and section markings before fabrication. Do not substitute on the basis of a similar numeric strength alone.</p>
@@ -457,32 +438,20 @@
                 <h3 class="category-title" data-i18n="steel.ibeam_heading"><i class="fas fa-grip-lines text-primary me-2"></i> I-Beams (Universal Beams &amp; Columns)</h3>
                 <!-- TODO(COTM): verify designations and weights against supplier datasheet -->
                 <div class="table-responsive">
-                    <table class="table table-striped table-hover">
+                    <table class="table">
+                        <caption class="visually-hidden">I-beam designations and dimensions</caption>
                         <thead class="table-dark">
                             <tr><th data-i18n="steel.designation">Designation</th><th data-i18n="steel.depth">Depth (mm)</th><th data-i18n="steel.flange_width">Flange Width (mm)</th><th data-i18n="steel.web_thickness">Web Thickness (mm)</th><th data-i18n="steel.weight">Weight (kg/m)</th><th data-i18n="steel.length">Length</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>IPE 100</td><td>100</td><td>55</td><td>4.1</td><td>8.1</td><td>6m, 12m</td></tr>
-                            <tr><td>IPE 120</td><td>120</td><td>64</td><td>4.4</td><td>10.4</td><td>6m, 12m</td></tr>
-                            <tr><td>IPE 140</td><td>140</td><td>73</td><td>4.7</td><td>12.9</td><td>6m, 12m</td></tr>
-                            <tr><td>IPE 160</td><td>160</td><td>82</td><td>5.0</td><td>15.8</td><td>6m, 12m</td></tr>
-                            <tr><td>IPE 180</td><td>180</td><td>91</td><td>5.3</td><td>18.8</td><td>6m, 12m</td></tr>
-                            <tr><td>IPE 200</td><td>200</td><td>100</td><td>5.6</td><td>22.4</td><td>6m, 12m</td></tr>
-                            <tr><td>IPE 220</td><td>220</td><td>110</td><td>5.9</td><td>26.2</td><td>12m</td></tr>
-                            <tr><td>IPE 240</td><td>240</td><td>120</td><td>6.2</td><td>30.7</td><td>12m</td></tr>
-                            <tr><td>IPE 270</td><td>270</td><td>135</td><td>6.6</td><td>36.1</td><td>12m</td></tr>
-                            <tr><td>IPE 300</td><td>300</td><td>150</td><td>7.1</td><td>42.2</td><td>12m</td></tr>
-                            <tr><td>IPE 360</td><td>360</td><td>170</td><td>8.0</td><td>57.1</td><td>12m</td></tr>
-                            <tr><td>IPE 400</td><td>400</td><td>180</td><td>8.6</td><td>66.3</td><td>12m</td></tr>
-                            <tr><td>IPE 500</td><td>500</td><td>200</td><td>10.2</td><td>90.7</td><td>12m</td></tr>
-                            <tr><td>IPE 600</td><td>600</td><td>220</td><td>12.0</td><td>122.4</td><td>12m</td></tr>
-                        </tbody>
+<tr><td>IPE 600</td><td>600</td><td>220</td><td>12.0</td><td>122.4</td><td>12m</td></tr><tr><td>IPE 500</td><td>500</td><td>200</td><td>10.2</td><td>90.7</td><td>12m</td></tr><tr><td>IPE 400</td><td>400</td><td>180</td><td>8.6</td><td>66.3</td><td>12m</td></tr><tr><td>IPE 360</td><td>360</td><td>170</td><td>8.0</td><td>57.1</td><td>12m</td></tr><tr><td>IPE 300</td><td>300</td><td>150</td><td>7.1</td><td>42.2</td><td>12m</td></tr><tr><td>IPE 270</td><td>270</td><td>135</td><td>6.6</td><td>36.1</td><td>12m</td></tr><tr><td>IPE 240</td><td>240</td><td>120</td><td>6.2</td><td>30.7</td><td>12m</td></tr><tr><td>IPE 220</td><td>220</td><td>110</td><td>5.9</td><td>26.2</td><td>12m</td></tr><tr><td>IPE 200</td><td>200</td><td>100</td><td>5.6</td><td>22.4</td><td>6m, 12m</td></tr><tr><td>IPE 180</td><td>180</td><td>91</td><td>5.3</td><td>18.8</td><td>6m, 12m</td></tr><tr><td>IPE 160</td><td>160</td><td>82</td><td>5.0</td><td>15.8</td><td>6m, 12m</td></tr><tr><td>IPE 140</td><td>140</td><td>73</td><td>4.7</td><td>12.9</td><td>6m, 12m</td></tr><tr><td>IPE 120</td><td>120</td><td>64</td><td>4.4</td><td>10.4</td><td>6m, 12m</td></tr><tr><td>IPE 100</td><td>100</td><td>55</td><td>4.1</td><td>8.1</td><td>6m, 12m</td></tr>
+</tbody>
                     </table>
                 </div>
                 <details class="buying-guide mt-3" open>
                     <summary>I-beam buying guide and common questions</summary>
                     <div class="pt-3">
-                        <h2 id="i-beam-guide">I-Beams — Buying Guide</h2>
+                        <h2 id="i-beam-guide">I-Beams — Buying Guide</h2><p class="buying-guide-short"><strong>In short:</strong> Match the exact IPE, HEA/HEB, UB or UC designation to the structural drawing. Confirm dimensions and delivery route before fabrication.</p>
                         <p>“I-beam” is a general description, while IPE, HEA, HEB, UB and UC identify particular section families and dimensions. IPE sections have relatively narrow parallel flanges; HEA and HEB are wide-flange European series with different mass and proportions; UB and UC are British universal beam and column series. The precise dimensions for a designation come from its section table. When a drawing names a series, use that designation rather than substituting a section that merely looks similar. Confirm the standard, grade and mass per meter in the quotation and material documentation.</p>
                         <p>IPE is often specified where the design needs a conventional beam profile with its associated flange proportions, but suitability depends on span, loading, lateral restraint, deflection limits, connection design and the governing code. The structural engineer must determine orientation and member capacity. For connections, provide the design drawings and identify end plates, cope cuts, holes, stiffeners, weld requirements and tolerances. Changes to flange width, web thickness or steel grade affect connection detailing and may require redesign; a supplier should not select a substitute from nominal depth alone.</p>
                         <p>Standard lengths vary with section family and availability. The catalog shows IPE designations and lengths, but it does not confirm inventory, maximum transportable length or whether a specific member can be cut. Include each designation, grade, number of pieces and finished length in the request. Where cutting is required, specify the cut tolerance, end preparation and whether the offcut must be returned. Consider the route to site, vehicle limits, lifting equipment and storage space before ordering long members; delivery feasibility should be confirmed for the actual destination.</p>
@@ -510,7 +479,8 @@
             <div class="product-category mb-5">
                 <h3 class="category-title" data-i18n="steel.tbeam_heading"><i class="fas fa-grip-lines text-primary me-2"></i> T-Beams</h3>
                 <div class="table-responsive">
-                    <table class="table table-striped table-hover">
+                    <table class="table">
+                        <caption class="visually-hidden">T-beam designations and dimensions</caption>
                         <thead class="table-dark">
                             <tr><th data-i18n="steel.designation">Designation</th><th data-i18n="steel.depth">Depth (mm)</th><th data-i18n="steel.flange_width">Flange Width (mm)</th><th data-i18n="steel.web_thickness">Web Thickness (mm)</th><th data-i18n="steel.weight">Weight (kg/m)</th><th data-i18n="steel.length">Length</th></tr>
                         </thead>
@@ -530,10 +500,10 @@
                 <details class="buying-guide mt-3" open>
                     <summary>T-beam buying guide and common questions</summary>
                     <div class="pt-3">
-                        <h2 id="t-beam-guide">T-Beams — Buying Guide</h2>
+                        <h2 id="t-beam-guide">T-Beams — Buying Guide</h2><p class="buying-guide-short"><strong>In short:</strong> Send a dimensioned drawing before ordering a custom T-section. COTM will need the grade, dimensions, quantity and finish for review.</p>
                         <p>A T-beam has a T-shaped cross-section, typically formed from a rolled section or fabricated from plate. It is different from a reinforced-concrete T-beam, where the concrete flange and web work with reinforcing bars as part of a composite structural member. In a steel T-section, the flange and stem dimensions, material grade and manufacturing route determine the section properties. State whether the project needs a standard rolled tee, a tee split from another section, or a fabricated piece; the term alone is not enough to define a purchasable product.</p>
                         <p>When requesting a quote, provide a drawing or schedule with overall depth, flange width and thickness, stem thickness, grade, length, quantity and any end preparation. Identify required tolerances and whether the member needs holes, welds, plates, notches or a surface finish. The catalog shows example TB designations but leaves some dimensions for supplier confirmation; do not infer missing dimensions from the designation. The engineer should review section properties and connection details for the intended loads and supports before fabrication or substitution.</p>
-                        <p>Common uses can include secondary framing, brackets, stiffeners and other members where a T profile suits the connection or available space. Actual structural use must follow the project design. A tee is often asymmetric about one axis, so its orientation and load path matter. Fabrication quality, straightness, weld procedure and inspection requirements should be stated if relevant to the job. If the member forms part of a larger assembly, provide the interface dimensions and reference drawing revision so the fabricator can coordinate it with plates, bolts and adjacent members.</p>
+                        <p>Common uses can include secondary framing, brackets, stiffeners and other members where a T profile suits the connection or available space. Actual structural use must follow the project design. A tee is often asymmetric about one axis, so its orientation and load path matter. Dimensional fit, straightness, weld procedure and inspection requirements should be stated if relevant to the job. If the member forms part of a larger assembly, provide the interface dimensions and reference drawing revision so the fabricator can coordinate it with plates, bolts and adjacent members.</p>
                         <p>Lead time for a custom T-beam cannot be stated without knowing whether a matching rolled section is available or the item must be fabricated. It may include material sourcing, cutting, welding, inspection, coating and transport. Request a schedule that identifies each milestone and ask whether delivery is to Merkato, another Addis Ababa site or a destination elsewhere in Ethiopia. Confirm the quotation’s assumptions, permissible substitutions and inspection documents in writing. Before production, approve the final drawing and ensure that dimensions, quantities and the requested grade match the structural documents.</p>
                         <h3>Frequently asked</h3>
                         <h4>Does COTM fabricate custom steel T-beams?</h4>
@@ -544,14 +514,15 @@
                         <p>No substitution should be made based on the shared name. They are different structural systems and require review by the responsible engineer.</p>
                     </div>
                 </details>
-                <p>Custom T-beam fabrications available — attach drawing in quote form.</p>
+                <p><strong>Custom fabrication:</strong> Attach the drawing and list the grade and quantity.</p><a class="btn btn-accent btn-lg" href="#steelQuoteForm">Request a T-beam quote — reply in 24 h</a>
             </div>
 
             <!-- 5. General Steel Sections -->
             <div class="product-category mb-5">
                 <h3 class="category-title" data-i18n="steel.sections_heading"><i class="fas fa-th text-primary me-2"></i> Steel Sections — Angles, Channels, Bars</h3>
                 <div class="table-responsive">
-                    <table class="table table-striped table-hover">
+                    <table class="table">
+                        <caption class="visually-hidden">Steel angles, channels, bars and size ranges</caption>
                         <thead class="table-dark">
                             <tr><th data-i18n="steel.type">Type</th><th data-i18n="steel.size_range">Size Range</th><th data-i18n="steel.thickness">Thickness</th><th data-i18n="steel.length">Length</th></tr>
                         </thead>
@@ -569,8 +540,8 @@
                 <details class="buying-guide mt-3" open>
                     <summary>Steel sections buying guide and common questions</summary>
                     <div class="pt-3">
-                        <h2 id="sections-guide">Steel Sections — Buying Guide</h2>
-                        <p>Angles, channels and bars are distinct products, and the name alone does not provide enough information for a reliable order. For an equal angle, state both matching leg dimensions and thickness; for an unequal angle, list each leg. Confirm whether dimensions are nominal, which section standard applies and the supplied length. Angles are used in many bracing and frame details, but their capacity depends on orientation, restraint, eccentricity and connection design. Provide the project drawing or a complete schedule if the items require drilled holes, mitres, welded plates or a particular finish.</p>
+                        <h2 id="sections-guide">Steel Sections — Buying Guide</h2><p class="buying-guide-short"><strong>In short:</strong> Specify section type, dimensions, thickness or diameter, grade and length in one schedule. This avoids substitutions and repeated questions.</p>
+                        <p>Angles, channels and bars are distinct products, and the name alone does not provide enough information for an accurate order. For an equal angle, state both matching leg dimensions and thickness; for an unequal angle, list each leg. Confirm whether dimensions are nominal, which section standard applies and the supplied length. Angles are used in many bracing and frame details, but their capacity depends on orientation, restraint, eccentricity and connection design. Provide the project drawing or a complete schedule if the items require drilled holes, mitres, welded plates or a particular finish.</p>
                         <p>UPN is a specific channel series with defined dimensions, while a C-purlin is generally a cold-formed profile used as secondary roof or wall framing. They are not interchangeable simply because both have a channel-like cross-section. C-purlins may have lips and dimensions that differ from hot-rolled channels; specify the exact product family, depth, flange, lip, thickness, grade and length. Confirm if the design depends on a particular section table or restraint condition. The supplier can quote an identified product, but a structural engineer must approve any proposed alternative.</p>
                         <p>Flat bar, square bar and round bar are solid products with different cross-sections and uses. For flat bar, specify width and thickness; for square bar, give side dimension; for round bar, give diameter. For every bar, identify steel grade, length, quantity and any cutting tolerance. The size ranges on a catalog page indicate product options, not confirmed stock. Where the product is used as a machined component, include surface and dimensional tolerances; where it becomes a structural element, reference the design specification. Avoid describing material only by a project nickname if a drawing or standard designation is available.</p>
                         <p>Before ordering mixed sections, group items by profile and length and provide a clear bill of materials. Clarify whether dimensions are millimeters, whether lengths are stock or finished, and whether bundles need separate labels. If paint, galvanizing or another coating is required, specify the system and preparation requirements rather than saying only “coated.” Quote comparisons should account for grade, standard, mass, cut service, delivery and documentation, not just the nominal size. For Addis Ababa site delivery, communicate access limits and unloading plans. Ask COTM to confirm current availability, price validity and the dispatch schedule before making commitments to installers.</p>
@@ -588,9 +559,10 @@
             <!-- 6. Metal Sheets -->
             <div class="product-category mb-5">
                 <h3 class="category-title" data-i18n="steel.metal_sheets_heading"><i class="fas fa-layer-group text-primary me-2"></i> Metal Sheets</h3>
-                <h4 data-i18n="steel.sheet_types">Sheet Types</h4>
+                <p><strong>Choose by job:</strong> roofing → GI or PPGI; fabrication → CR or HR; wet or corrosive exposure → confirm coating and stainless grade with the engineer.</p><h4 data-i18n="steel.sheet_types">Sheet Types</h4>
                 <div class="table-responsive">
-                    <table class="table table-striped table-hover">
+                    <table class="table">
+                        <caption class="visually-hidden">Metal sheet types, thicknesses, sizes and finishes</caption>
                         <thead class="table-dark">
                             <tr><th data-i18n="steel.type">Type</th><th data-i18n="steel.thickness">Thickness</th><th data-i18n="steel.standard_sheet_sizes">Standard Sheet Sizes</th><th data-i18n="steel.finish">Finish</th></tr>
                         </thead>
@@ -607,7 +579,8 @@
                 </div>
                 <h4>Standards &amp; Grades</h4>
                 <div class="table-responsive">
-                    <table class="table table-striped table-hover">
+                    <table class="table">
+                        <caption class="visually-hidden">Applicable steel standards and grades</caption>
                         <thead class="table-dark">
                             <tr><th data-i18n="steel.standard">Standard</th><th data-i18n="steel.applicable_to">Applicable to</th><th data-i18n="steel.grade">Grade</th></tr>
                         </thead>
@@ -625,15 +598,15 @@
                 <details class="buying-guide mt-3" open>
                     <summary>Metal sheet buying guide and common questions</summary>
                     <div class="pt-3">
-                        <h2 id="sheets-guide">Metal Sheets — Buying Guide</h2>
+                        <h2 id="sheets-guide">Metal Sheets — Buying Guide</h2><p class="buying-guide-short"><strong>In short:</strong> Start with the job, coating and exposure. Then match thickness, width, grade and finish to the project drawing.</p>
                         <p>Choose a sheet by base material, forming process, coating or finish, thickness and final use. Galvanized (GI) sheet has a zinc coating; prepainted galvanized steel (PPGI) adds a factory paint system over a coated substrate. Cold-rolled (CR) products are often selected where surface finish and forming characteristics matter, while hot-rolled (HR) sheet and plate serve different thickness and fabrication needs. These descriptions do not replace a grade or standard. State the full required designation and ask for the relevant certificate if the project controls chemistry, mechanical properties or coating.</p>
-                        <p>Thickness should be set by the design and service conditions. Coating mass, paint system, substrate grade, forming method and edge protection influence durability as much as nominal thickness. In Ethiopia, local exposure can vary considerably between an inland highland site, a wet area and an industrial environment, so there is no single sheet or coating that is best for every climate. Have the project designer specify corrosion protection and confirm compatible fasteners, cut-edge treatment and maintenance. Avoid assuming that a product's color or surface appearance identifies its base steel or coating.</p>
+                        <p>Thickness should be set by the design and service conditions. Coating mass, paint system, substrate grade, forming method and edge protection influence durability as much as nominal thickness. In Ethiopia, local exposure can vary considerably between an inland highland site, a wet area and an industrial environment, so there is no single sheet or coating that is suitable for every climate. Have the project designer specify corrosion protection and confirm compatible fasteners, cut-edge treatment and maintenance. Avoid assuming that a product's color or surface appearance identifies its base steel or coating.</p>
                         <p>Corrugated profiles are formed to provide stiffness and are commonly used in roof and wall cladding; flat sheets may suit fabrication, panels or covers. Profile geometry, effective cover width, support spacing, slope, overlaps and fixing details affect performance. GI and PPGI sheets can be supplied as flat sheets or coils depending on the product and service. If ordering coils or slit-to-width material, provide width, inner and outer diameter constraints, coil mass limits, edge condition and packaging needs. Confirm that the receiving equipment can safely handle the supplied coil or bundle.</p>
                         <p>For galvanized sheet, the catalog references ASTM A653 and JIS G3302; for cold-rolled sheet it references EN 10130; and for other sheet products it lists additional standards. Those references are examples, not proof that every listed material is certified to every cited document. Confirm the exact standard and edition, grade, coating designation, dimensions and certificate with the supplier before purchase. Compare quotations on equivalent specifications and check whether prices include slitting, profiling, protective film, packing and delivery. For roofing in Addis Ababa, use the project specification to decide between GI and PPGI, then verify availability and expected delivery directly with COTM.</p>
                         <h3>Frequently asked</h3>
                         <h4>What is the difference between GI and PPGI sheet?</h4>
                         <p>GI describes zinc-coated steel sheet; PPGI is a pre-painted galvanized steel product. Confirm coating, paint system, substrate grade and thickness for the specified product.</p>
-                        <h4>Which metal sheet is best for roofing in Addis Ababa?</h4>
+                        <h4>Which sheet should I specify for Addis Ababa roofing?</h4>
                         <p>There is no single answer for every roof. Choose profile, base-metal thickness, coating and paint system from the project's exposure, design and maintenance requirements.</p>
                         <h4>Do you deliver sheet coils and slit-to-width?</h4>
                         <p>The catalog mentions coils and slit-to-width service. Confirm current capability, widths, tolerances, packaging and delivery with COTM for your order.</p>
@@ -643,7 +616,7 @@
 
             <!-- Quote Form -->
             <div class="quote-form-section">
-                <h3 class="text-center mb-4" data-i18n="steel.quote_title">Request Steel Price Quote</h3>
+                <h3 class="text-center mb-4" data-i18n="steel.quote_title">Request a firm steel quote</h3><p class="text-center mb-3">Include the grade, size and quantity. COTM aims to reply within 24 business hours. Your details are used only for this request.</p>
                 <!-- TODO(COTM): verify Formspree account ownership -->
                 <form id="steelQuoteForm" class="row g-3" action="https://formspree.io/f/mjggvjja" method="POST" enctype="multipart/form-data">
                     <input type="hidden" name="_subject" value="COTM Steel Quote Request">
@@ -726,7 +699,7 @@
                         </div>
                     </div>
                     <div class="col-12 text-center">
-                        <button type="submit" class="btn btn-primary btn-lg" data-i18n="steel.submit">Submit Quote Request</button>
+                        <button type="submit" class="btn btn-primary btn-lg" data-i18n="steel.submit">Request quote — reply in 24 h</button>
                     </div>
                 </form>
             </div>
@@ -747,7 +720,7 @@
             <div class="row">
                 <div class="col-md-4">
                     <img src="../icon.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
-                    <p data-i18n="footer.tagline">Your trusted partner for quality construction materials in Ethiopia.</p>
+                    <p data-i18n="footer.tagline">COTM steel and metal supply for construction across Ethiopia.</p>
                 </div>
                 <div class="col-md-4">
                     <h5 data-i18n="steel.contact_department">Contact Steel Department</h5>
