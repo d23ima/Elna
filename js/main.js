@@ -348,22 +348,31 @@ function initializeScrollReveal() {
 }
 
 function initializeStatCounters() {
-    const counters = document.querySelectorAll('.stat-num[data-target]');
+    const counters = document.querySelectorAll('.proof-num[data-target], .stat-num[data-target]');
     if (!counters.length) return;
 
     function animateCounter(counter) {
-        const target = Number(counter.dataset.target);
-        if (!Number.isFinite(target)) return;
-        const start = performance.now();
-        const duration = 1200;
+        try {
+            const target = Number(counter.dataset.target);
+            if (!Number.isFinite(target)) return;
+            const finalText = counter.textContent.trim();
+            const start = performance.now();
+            const duration = 1200;
 
-        function update(now) {
-            const progress = Math.min((now - start) / duration, 1);
-            counter.textContent = Math.floor(target * progress).toLocaleString('en');
-            if (progress < 1) window.requestAnimationFrame(update);
+            function update(now) {
+                const progress = Math.min((now - start) / duration, 1);
+                counter.textContent = Math.floor(target * progress).toLocaleString('en');
+                if (progress < 1) {
+                    window.requestAnimationFrame(update);
+                } else {
+                    counter.textContent = finalText || target.toLocaleString('en');
+                }
+            }
+
+            window.requestAnimationFrame(update);
+        } catch (error) {
+            counter.textContent = counter.dataset.target;
         }
-
-        window.requestAnimationFrame(update);
     }
 
     if (!('IntersectionObserver' in window)) {

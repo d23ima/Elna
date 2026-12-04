@@ -1,53 +1,51 @@
-.language-switcher {
-    position: relative;
-}
+.language-switcher { position: relative; }
 
 .lang-btn {
+    min-height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
     background: transparent;
-    border: 1px solid rgba(255, 255, 255, .4);
-    color: #fff;
+    color: var(--ink);
     padding: 6px 14px;
-    border-radius: 20px;
     font-size: .85rem;
     cursor: pointer;
 }
 
 .lang-dropdown {
     position: absolute;
+    z-index: 1050;
     top: calc(100% + 8px);
     right: 0;
-    background: #fff;
-    border-radius: 6px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
     min-width: 170px;
-    padding: 6px 0;
     display: none;
-    z-index: 1050;
+    padding: 6px 0;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--bg-1);
 }
 
-.lang-dropdown.show {
-    display: block;
-}
+.lang-dropdown.show { display: block; }
 
 .lang-option {
     display: block;
     width: 100%;
-    text-align: left;
+    border: 0;
     background: none;
-    border: none;
+    color: var(--ink-muted);
     padding: 9px 16px;
-    color: #333;
+    text-align: left;
     cursor: pointer;
     font-size: .9rem;
 }
 
 .lang-option:hover,
 .lang-option.active {
-    background: #f2f5fa;
-    color: #1a4b8c;
+    background: var(--bg-2);
+    color: var(--ink);
 }
 
 html[lang="am"] body,
-html[lang="ti"] body {
-    font-family: 'Noto Sans Ethiopic', 'Montserrat', sans-serif;
+html[lang="ti"] body,
+html[lang="om"] body {
+    font-family: "Inter", "Noto Sans Ethiopic", system-ui, sans-serif;
 }
