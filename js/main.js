@@ -318,8 +318,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Telegram integration
     window.openTelegram = function() {
-        // TODO(COTM): supply real value and replace placeholder
-        window.open('https://t.me/[COTM_TELEGRAM]', '_blank');
+        showToast('Telegram is not connected yet. Use WhatsApp or call COTM.', 'info');
     };
     
     // WhatsApp integration

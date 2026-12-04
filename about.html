@@ -42,27 +42,26 @@
     });
   });
 </script>
-    <link rel="alternate" hreflang="en" href="https://[COTM_DOMAIN]/about.html">
-    <link rel="alternate" hreflang="am" href="https://[COTM_DOMAIN]/about.html?lang=am">
-    <link rel="alternate" hreflang="om" href="https://[COTM_DOMAIN]/about.html?lang=om">
-    <link rel="alternate" hreflang="ti" href="https://[COTM_DOMAIN]/about.html?lang=ti">
-    <link rel="alternate" hreflang="x-default" href="https://[COTM_DOMAIN]/about.html">
+    <link rel="alternate" hreflang="en" href="https://www.cotm-web.vercel.app/about.html">
+    <link rel="alternate" hreflang="am" href="https://www.cotm-web.vercel.app/about.html?lang=am">
+    <link rel="alternate" hreflang="om" href="https://www.cotm-web.vercel.app/about.html?lang=om">
+    <link rel="alternate" hreflang="ti" href="https://www.cotm-web.vercel.app/about.html?lang=ti">
+    <link rel="alternate" hreflang="x-default" href="https://www.cotm-web.vercel.app/about.html">
     <link rel="preload" as="image" href="images/warehouse-exterior.jpg" fetchpriority="high">
 
-    <link rel="canonical" href="https://[COTM_DOMAIN]/about.html">
+    <link rel="canonical" href="https://www.cotm-web.vercel.app/about.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="COTM">
     <meta property="og:title" content="About COTM — Steel Supplier in Addis Ababa, Ethiopia">
     <meta property="og:description" content="COTM is an Ethiopian steel and metal supplier serving contractors, developers and public projects. Visit our Merkato / Uganda Street location in Addis Ababa.">
-    <meta property="og:url" content="https://[COTM_DOMAIN]/about.html">
-    <!-- TODO(COTM): supply the final 1200x630 social preview image; do not use placeholder imagery. -->
-    <meta property="og:image" content="https://[COTM_DOMAIN]/images/og-image.jpg">
+    <meta property="og:url" content="https://www.cotm-web.vercel.app/about.html">
+    <meta property="og:image" content="https://www.cotm-web.vercel.app/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:" content="summary_large_image">
     <meta name="twitter:title" content="About COTM — Steel Supplier in Addis Ababa, Ethiopia">
     <meta name="twitter:description" content="COTM is an Ethiopian steel and metal supplier serving contractors, developers and public projects. Visit our Merkato / Uganda Street location in Addis Ababa.">
-    <meta name="twitter:image" content="https://[COTM_DOMAIN]/images/og-image.jpg">
+    <meta name="twitter:image" content="https://www.cotm-web.vercel.app/images/og-image.jpg">
     <!--
     Per-page SEO target keywords (use naturally): Ethiopian steel company; COTM.
     -->
@@ -72,9 +71,9 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://[COTM_DOMAIN]/#organization",
+      "@id": "https://www.cotm-web.vercel.app/#organization",
       "name": "COTM",
-      "url": "https://[COTM_DOMAIN]/"
+      "url": "https://www.cotm-web.vercel.app/"
     },
     {
       "@type": "BreadcrumbList",
@@ -83,13 +82,13 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://[COTM_DOMAIN]/"
+          "item": "https://www.cotm-web.vercel.app/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "About",
-          "item": "https://[COTM_DOMAIN]/about.html"
+          "item": "https://www.cotm-web.vercel.app/about.html"
         }
       ]
     }
@@ -136,7 +135,7 @@
 
     <main id="main">
     <!-- Page Header -->
-    <section class="hero" style="--hero-bg: url('images/warehouse-exterior.jpg');">
+    <section class="hero" style="--hero-bg: url('/images/warehouse-exterior.jpg');">
         <div class="container hero-inner">
             <p class="hero-eyebrow">COTM · Addis Ababa</p>
             <h1 class="hero-title" data-i18n="about.about_us">About COTM</h1>
@@ -148,7 +147,7 @@
             <ul class="hero-trust" aria-label="COTM service highlights">
                 <li><i class="fas fa-certificate" aria-hidden="true"></i> Material documents on request</li>
                 <li><i class="fas fa-truck-fast" aria-hidden="true"></i> Delivery by zone</li>
-                <li><i class="fas fa-shield-halved" aria-hidden="true"></i> <!-- TODO(COTM): confirm company history -->Company history</li>
+                <li><i class="fas fa-shield-halved" aria-hidden="true"></i> Specification-based quotes</li>
             </ul>
         </div>
     </section>
@@ -219,8 +218,8 @@
                 <div class="col-md-3 text-center mb-4">
                     <div class="value-icon">
                         <i class="fas fa-truck-fast fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.reliability">Reliability</h5>
-                        <p data-i18n="about.reliability_text">Consistent supply and on-time delivery, ensuring projects stay on schedule.</p>
+                        <h5 data-i18n="about.reliability">Delivery planning</h5>
+                        <p data-i18n="about.reliability_text">Stock, vehicle access and unloading details are confirmed before dispatch.</p>
                     </div>
                 </div>
             </div>
@@ -235,10 +234,8 @@
                 <div class="col-md-4 text-center mb-4">
                     <div class="team-">
                         <img src="images/gm-photo.jpg" alt="CEO - COTM" class="img-fluid  mb-3 team-photo" width="608" height="1080" loading="lazy" decoding="async">
-                        <!-- TODO(COTM): supply GM name and title -->
                         <h5 data-i18n="about.gm_name">Mr. Senay Debrom</h5>
                         <p class="text-muted" data-i18n="about.gm_title">CEO</p>
-                        <!-- TODO(COTM): confirm CEO experience years and approved biography -->
                         <p data-i18n="about.gm_bio">The COTM CEO leads the company with responsibility for sales, supply and customer support.</p>
                     </div>
                 </div>
@@ -274,8 +271,8 @@
                 <div class="col-md-3 text-center mb-4">
                     <div class="certification-item">
                         <i class="fas fa-award fa-3x text-primary mb-3"></i>
-                        <h5 data-i18n="about.esa_certified">ESA Certified</h5>
-                        <p data-i18n="about.esa_text">All materials meet Ethiopian Standards Agency requirements</p>
+                        <h5 data-i18n="about.esa_certified">Standards review</h5>
+                        <p data-i18n="about.esa_text">Request the applicable standard and material document for each order.</p>
                     </div>
                 </div>
                 <div class="col-md-3 text-center mb-4">
@@ -319,9 +316,6 @@
                     <img src="icon.png" alt="COTM" height="50" width="52" loading="lazy" decoding="async">
                     <p data-i18n="footer.tagline">COTM steel and metal supply for construction across Ethiopia.</p>
                     <div class="social-links">
-                        <a href="#" class="text-white me-3" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
-                        <a href="#" class="text-white me-3" aria-label="Telegram"><i class="fab fa-telegram" aria-hidden="true"></i></a>
-                        <a href="#" class="text-white me-3" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
                     </div>
                 </div>
                 <!-- In the footer, add this section or modify existing one: -->

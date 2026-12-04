@@ -4,4 +4,4 @@ Disallow: /thank-you.html
 Disallow: /404.html
 Disallow: /products/distributor.html?*
 
-Sitemap: https://[COTM_DOMAIN]/sitemap.xml
+Sitemap: https://www.cotm-web.vercel.app/sitemap.xml

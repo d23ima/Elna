@@ -86,6 +86,7 @@ main h2.text-center { text-align: left; }
 a { color: var(--accent); }
 a:hover { color: var(--accent-2); }
 p { margin-top: 0; }
+a, code, small, p, span { overflow-wrap: anywhere; }
 
 :where(a,button,input,select,textarea,[tabindex]):focus-visible {
     outline: 3px solid var(--accent);
@@ -504,6 +505,7 @@ main > section { padding: 7rem 6vw; }
 .table tbody td { border-color: #D8D3CA; padding: 14px 16px; }
 .table-striped > tbody > tr:nth-of-type(odd) > * { --bs-table-accent-bg: #EFEBE4; }
 .table tbody tr:nth-of-type(odd) > * { background: transparent; }
+.table-responsive { max-width: 100%; overflow-x: auto; }
 .table thead th { position: sticky; top: 78px; z-index: 2; }
 .table tbody td:nth-child(n+2),
 .table thead th:nth-child(n+2) { text-align: right; }
@@ -746,7 +748,7 @@ body > footer p:last-child { text-align: right; }
     main > section { padding: 4.5rem 5vw; }
     .specs, .proof, .voices { padding: 5rem 5vw; }
     .spec-grid { grid-template-columns: 1fr; }
-    .proof-grid { grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    .proof-grid { grid-template-columns: 1fr; gap: 1.25rem; }
     .proof-item { padding-left: .75rem; }
     .partner-strip { grid-template-columns: repeat(2,1fr); }
     .why-grid { grid-template-columns: 1fr; }
